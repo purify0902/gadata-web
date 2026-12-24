@@ -241,6 +241,13 @@ body:not(:has(#home-view:not([hidden]))) header b{font-size:27.3px;line-height:1
 /* 함께한 일 영어 제목: 가장 긴 이름이 사진 폭에 한 줄로 차는 크기입니다. */
 #made .tile{container-type:inline-size}
 html[lang=en] #made .tile h3{font-size:min(24.3px,4.45cqi)}
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:clamp(40px,5vw,64px)}
+.ways a{position:relative;border-top:1.5px solid var(--ink);padding:24px 48px 0 0;transition:color .2s}
+.ways h2{font:700 27.3px/1.4 var(--serif);margin-bottom:8px}
+.ways p{color:var(--sub)}
+.ways i{position:absolute;right:0;top:28px;font-style:normal;font-size:21.3px;color:var(--red);transition:transform .3s}
+.ways a:hover h2{color:var(--red)}.ways a:hover i{transform:translateX(4px)}
+@media(max-width:640px){.ways{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:40px}.ways a{padding-top:16px}.ways h2{font-size:21.3px;margin-bottom:4px}.ways i{top:18px}}
 /* 영역을 한 칸씩 건너 옅은 바탕으로 나눕니다. */
 #home-view section:nth-of-type(odd),#guide section:nth-of-type(odd),#send section:nth-of-type(odd){background:#f1eee9;box-shadow:0 0 0 100vmax #f1eee9;clip-path:inset(0 -100vmax)}
 .who,.ask button{color:#bd3820}
@@ -298,6 +305,10 @@ body:has(#home-view:not([hidden])) .ja-head{display:none}
   <h1 class="name" aria-label="가:닿다"><span>가</span><span class="dot">:</span><span class="to">닿다</span></h1>
   <p class="tag" data-en="To reach someone, near or far">멀리 있는 마음까지 닿는 일</p>
   <div class="row"><p class="label" data-en="Gadata comes from the Korean word 가닿다.&lt;br&gt;It means to reach someone.">우리말 "가닿다"에서 온 이름입니다.<br>Gadata. To reach someone, near or far</p><button class="btn" data-talk id="talk-top" data-en="Contact us">상담하기</button></div>
+  <nav class="ways" aria-label="두 가지 일">
+   <a href="#guide"><h2 data-en="We make">만들어 드립니다</h2><p data-en="Websites, videos, writing, print design">홈페이지, 소개 영상, 소개 글, 인쇄물</p><i>→</i></a>
+   <a href="#send"><h2 data-en="We buy and send">사서 보내 드립니다</h2><p data-en="Korean products, shipped abroad">한국 제품 해외 구매 대행</p><i>→</i></a>
+  </nav>
  </div>
  <section class="work" aria-labelledby="w">
   <h2 class="label" id="w" data-en="What we do">하는 일</h2>
