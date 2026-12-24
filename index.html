@@ -236,8 +236,8 @@ h1[tabindex]:focus{outline:none}
  footer dl{gap:8px}
 }
 /* 로고: 첫 화면에는 큰 이름이 있어 그대로 두고, 다른 화면에서만 키웁니다. */
-body:has(#home-view[hidden]) header b{font-size:27.3px;line-height:1.3}
-@media (max-width:640px){body:has(#home-view[hidden]) header b{font-size:25.3px}}
+body:not(:has(#home-view:not([hidden]))) header b{font-size:27.3px;line-height:1.3}
+@media (max-width:640px){body:not(:has(#home-view:not([hidden]))) header b{font-size:25.3px}}
 /* 함께한 일 영어 제목: 가장 긴 이름이 사진 폭에 한 줄로 차는 크기입니다. */
 #made .tile{container-type:inline-size}
 html[lang=en] #made .tile h3{font-size:min(24.3px,4.45cqi)}
@@ -322,13 +322,13 @@ body:has(#home-view:not([hidden])) .ja-head{display:none}
   <h2 class="label" id="pp" data-en="Who we are">일하는 사람</h2>
   <p class="vow" data-en="We reach you through&lt;br&gt;warm, sincere communication.">사람 냄새 나는<br>따뜻한 소통으로 닿겠습니다.</p>
   <div class="duo">
-   <div><p class="who" data-en="Person 1">사람 1</p><h3 data-en="Plans content and designs it">콘텐츠를 기획하고 디자인합니다</h3><dl>
+   <div><p class="who" data-en="Planning &amp; design">기획·디자인</p><h3 data-en="Plans content and designs it">콘텐츠를 기획하고 디자인합니다</h3><dl>
     <div><dt data-en="Content marketing">콘텐츠 마케팅</dt><dd data-en="10+ years">10년 이상</dd></div>
     <div><dt data-en="Print design (POP displays, brochures)">편집 디자인(POP, 브로셔 등 인쇄물)</dt><dd data-en="7 years">7년</dd></div>
     <div><dt data-en="Naver Smart Store setup, Shopify setup and operation">네이버 스마트스토어, 쇼피파이 구축과 운영</dt><dd data-en="5 years">5년</dd></div>
     <div><dt data-en="Cosmetics B2B">화장품 B2B 실무</dt><dd data-en="5 years">5년</dd></div>
    </dl></div>
-   <div><p class="who" data-en="Person 2">사람 2</p><h3 data-en="Builds websites and software">홈페이지와 프로그램을 만듭니다</h3><dl>
+   <div><p class="who" data-en="Software development">설계·개발</p><h3 data-en="Builds websites and software">홈페이지와 프로그램을 만듭니다</h3><dl>
     <div><dt data-en="Software planning and design">프로그램 기획과 설계</dt><dd data-en="25 years">25년</dd></div>
     <div><dt data-en="Leading public-sector projects and reviewing designs (PM, PL)">공공 프로젝트 총괄과 설계 점검 (PM,&nbsp;PL)</dt><dd data-en="20 years">20년</dd></div>
    </dl></div>
@@ -384,24 +384,24 @@ body:has(#home-view:not([hidden])) .ja-head{display:none}
   <div><span>4</span><h3 data-en="Print design">인쇄물 디자인</h3><p data-en="We design posters, banners and booklets in one matching style.">포스터와 현수막, 자료집을 같은 분위기로 맞춥니다.</p></div>
  </div>
  <section><h2 class="t" data-en="Included with every website">홈페이지 제작 시 함께 해 드립니다</h2>
- <p class="note intro" data-en="A website only helps when people can find it. So we register it with search engines too.">만들어도 검색에 나오지 않으면 찾아오기 어렵습니다. 그래서 검색 등록까지 마치고 드립니다.</p><dl class="rows">
+ <p class="note intro" data-en="A website only helps when people can find it. So we register it with search engines too.">만들어도 검색에 나오지 않으면 찾아오기 어렵습니다. 그래서 검색 등록까지 해 드립니다.</p><dl class="rows">
   <div><dt data-en="Search registration">검색 등록</dt><dd data-en="We register your site with Naver and Google.">네이버와 구글에 사이트를 등록합니다.</dd></div>
-  <div><dt data-en="Search setup (SEO)">검색 설정(SEO)</dt><dd data-en="We write a title and description for each page and submit a site map.">페이지마다 제목과 설명을 넣고, 사이트&nbsp;지도를 제출합니다.</dd></div>
-  <div><dt data-en="AI search setup (GEO)">AI 검색 설정(GEO)</dt><dd data-en="We organize your information so AI can read it well.">AI가 내용을 잘 읽도록 정보를 정리합니다.</dd></div>
+  <div><dt data-en="SEO setup">검색 설정(SEO)</dt><dd data-en="We write a title and description for each page and submit a site map.">페이지마다 제목과 설명을 넣고, 사이트&nbsp;지도를 제출합니다.</dd></div>
+  <div><dt data-en="AI search optimization (GEO)">AI 검색 설정(GEO)</dt><dd data-en="We organize your information so AI can read it well.">AI가 내용을 잘 읽도록 정보를 정리합니다.</dd></div>
   <div><dt data-en="Website maintenance">홈페이지 유지보수</dt><dd data-en="Free for 30 days after delivery. After that, we agree on it separately.">납품 뒤 30일은 무료입니다. 그&nbsp;뒤의 유지보수는 따로 협의합니다.</dd></div>
   <div><dt data-en="Already have a website?">홈페이지가 이미 있다면</dt><dd data-en="You can order just the search work. Send us your website address and we will check it and give you a price.">검색 등록과 설정만 따로 맡기실 수 있습니다. 홈페이지 주소를 알려 주시면 살펴보고 견적을 드립니다.</dd></div>
   <div><dt data-en="Please note">알아 두실 점</dt><dd data-en="Naver and Google decide the ranking, so we do not promise a position. Keyword research and monthly search care are quoted separately.">검색 순위는 네이버와 구글이 정하므로 약속드리지 않습니다. 검색어&nbsp;조사와 매달 하는 검색 관리는 따로 견적을 드립니다.</dd></div></dl></section>
  <section><h2 class="t" data-en="Steps">진행 순서</h2><dl class="rows">
   <div><dt data-en="Talk">상담</dt><dd data-en="Tell us by chat what you want to do. The more detail you give, the sooner we can start.">채널톡으로 하고 싶은 일을 알려 주세요. 자세히 작성할수록 시작이 빠릅니다.</dd></div>
   <div><dt data-en="Scope">범위 확인</dt><dd data-en="We put the work, dates and price on one page.">만들 것과 기간, 금액을 한 장으로 정리해 드립니다.</dd></div>
-  <div><dt data-en="Draft">시안</dt><dd data-en="You get one draft and up to two rounds of changes.">시안 1개를 드리고 2번까지 고칩니다.</dd></div>
+  <div><dt data-en="Draft">시안</dt><dd data-en="You get one draft and up to two rounds of changes. Requests sent together count as one round.">시안 1개를 드리고 2번까지 고칩니다. 한 번에 모아 주신 수정은 1번으로 셉니다.</dd></div>
   <div><dt data-en="Make">제작</dt><dd data-en="We build the approved draft, then make one round of changes.">확정된 시안으로 만들고, 제작 뒤 1번 고칩니다.</dd></div>
   <div><dt data-en="Deliver">납품</dt><dd data-en="We check it with you on computer and phone, then hand it over.">PC와 모바일에서 함께 확인한 뒤 드립니다.</dd></div></dl></section>
  <section><h2 class="t" data-en="Before we start">시작하기 전에 알아 두실 점</h2><dl class="rows">
-  <div><dt data-en="Time">기간</dt><dd data-en="Counted from the day we receive all your materials.">자료를 모두 받은 날부터 셉니다.</dd></div>
+  <div><dt data-en="Time">기간</dt><dd data-en="The work period starts the day we receive all your materials.">제작 기간은 자료를 모두 받은 날부터 셉니다.</dd></div>
   <div><dt data-en="Payment">결제</dt><dd data-en="50% at the start, 30% when the draft is approved, 20% on delivery. VAT is extra.">시작할 때 50%, 시안 확정 때 30%, 납품 때 20%입니다. 부가세는 따로 붙습니다.</dd></div>
-  <div><dt data-en="Care">관리</dt><dd data-en="Free care for 30 days after delivery.">납품 뒤 30일은 무료로 관리해 드립니다.</dd></div>
-  <div><dt data-en="Not included">하지 않는 일</dt><dd data-en="Photo shoots and running ads.">사진 촬영과 광고 집행은 포함되지 않습니다.</dd></div></dl></section>
+  <div><dt data-en="Maintenance">관리</dt><dd data-en="30 days of free maintenance after delivery.">납품 뒤 30일은 무료로 관리해 드립니다.</dd></div>
+  <div><dt data-en="Not included">하지 않는 일</dt><dd data-en="Photo shoots and ad management.">사진 촬영과 광고 집행은 포함되지 않습니다.</dd></div></dl></section>
  <section><button class="btn" data-talk id="talk-guide" data-en="Chat with us">채널톡으로 상담하기</button></section>
 </main>
 
@@ -415,7 +415,7 @@ body:has(#home-view:not([hidden])) .ja-head{display:none}
  <section><h2 class="t" data-en="Korean products we mainly buy">주로 사 드리는 것</h2>
   <div class="goods">
    <div><h3 data-en="Cosmetics">화장품</h3><ul><li data-en="Skincare">기초 화장품</li><li data-en="Sunscreen">선크림</li><li data-en="Sheet masks and more">마스크팩 등</li></ul></div>
-   <div><h3 data-en="Stationery">문구</h3><ul><li data-en="Stickers">스티커</li><li data-en="Pens">펜</li><li data-en="Diaries and more">다이어리 등</li></ul></div>
+   <div><h3 data-en="Stationery">문구</h3><ul><li data-en="Stickers">스티커</li><li data-en="Pens">펜</li><li data-en="Planners and more">다이어리 등</li></ul></div>
   </div>
   <p class="goods-note" data-en="* Looking for something else? Please ask us.">* 기타 품목도 문의 주세요.</p>
  </section>
@@ -428,8 +428,8 @@ body:has(#home-view:not([hidden])) .ja-head{display:none}
 </dl></section>
  <section><h2 class="t" data-en="Before we send">보내기 전에 알아 두실 점</h2><dl class="rows">
   <div><dt data-en="Cost">비용</dt><dd><ul class="dots"><li data-en="Product + service fee + all shipping + payment fee">제품값 + 대행 수수료 + 한국·해외 배송비 + 결제 수수료</li><li data-en="Service fee: 10% of product price (min. KRW 10,000)">대행 수수료: 제품값의 10% (최소 10,000원)</li><li data-en="Price: sale price on quote date (savings refunded)">제품값: 견적일 할인가 (더 싸게 사면 차액 환불)</li><li data-en="Exchange rate: the day you pay">환율: 입금일 기준</li><li data-en="If the price changes or it sells out, we tell you first and refund if you prefer">가격이 바뀌거나 품절되면 먼저 알리고, 원하시면 환불</li></ul></dd></div>
-  <div><dt data-en="Customs">관세와 세금</dt><dd data-en="Import duty and tax are paid by the receiver.">받는 나라에서 붙는 관세와 세금은 받는&nbsp;분이 내십니다.</dd></div>
-  <div><dt data-en="Limits">보내기 어려운&nbsp;것</dt><dd data-en="Flammable items, such as perfume or spray, and items your country does not allow.">향수나 스프레이처럼 불이 붙기 쉬운 것, 받는 나라에서 막는 것은 보내기 어렵습니다.</dd></div>
+  <div><dt data-en="Duties and taxes">관세와 세금</dt><dd data-en="Import duty and tax are paid by the receiver.">받는 나라에서 붙는 관세와 세금은 받는&nbsp;분이 내십니다.</dd></div>
+  <div><dt data-en="Shipping restrictions">보내기 어려운&nbsp;것</dt><dd data-en="Flammable items, such as perfume or spray, and items your country does not allow.">향수나 스프레이처럼 불이 붙기 쉬운 것, 받는 나라에서 막는 것은 보내기 어렵습니다.</dd></div>
    <div><dt data-en="B2B terms">B2B 거래 조건</dt><dd><ul class="dots"><li data-en="T/T (bank transfer), FCA (EXW on request)">결제 T/T(은행 송금), 인도 조건 FCA (EXW 가능)</li><li data-en="Gadata: export declaration, handover to carrier in Korea">수출 신고, 한국 내 운송사 인도는 가:닿다가 맡습니다</li><li data-en="Buyer: international shipping, import clearance">국제 운송, 수입 통관은 주문하신 회사가 맡습니다</li></ul></dd></div>
 </dl></section>
  <section><button class="btn" data-talk id="talk-send" data-en="Chat with us">채널톡으로 상담하기</button></section>
@@ -445,7 +445,7 @@ body:has(#home-view:not([hidden])) .ja-head{display:none}
  <div><dt data-en="Representative">대표자</dt><dd data-en="Coming soon">준비 중</dd></div>
  <div><dt data-en="Address">주소</dt><dd data-en="Coming soon">준비 중</dd></div>
  <div><dt data-en="Email">이메일</dt><dd data-en="Coming soon">준비 중</dd></div>
- <div><dt data-en="Online sales No.">통신판매업 신고번호</dt><dd data-en="Coming soon">준비 중</dd></div>
+ <div><dt data-en="Mail-order sales registration No.">통신판매업 신고번호</dt><dd data-en="Coming soon">준비 중</dd></div>
  <div><dt data-en="Terms of use">이용약관</dt><dd data-en="Coming soon">준비 중</dd></div>
 </dl></div></footer>
 <button id="to-top" aria-label="맨 위로" title="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
