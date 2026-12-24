@@ -49,9 +49,13 @@ h2.label::before,h2.t::before{content:'';display:inline-block;width:5px;height:1
 @keyframes show{from{opacity:0}}
 
 section{padding-block:clamp(56px,8vw,104px)}
-#home-view section{padding-block:clamp(36px,5.4vw,70px)}
-.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:36px}
-.cols>div{border-top:1.5px solid var(--ink);padding-top:22px}
+/* --gap: 바탕색이 바뀌는 곳의 위아래 여백. 모든 화면이 이 값 하나를 씁니다. */
+/* --mid: 구역 제목과 그 아래 내용 사이 */
+:root{--gap:clamp(64px,7.5vw,96px);--mid:clamp(56px,5.6vw,72px)}
+@media (max-width:640px){:root{--mid:42px}}
+#home-view section{padding-block:var(--gap)}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:var(--mid)}
+.cols>div{border-top:1.5px solid var(--ink);padding-top:28px}
 .cols h3{font:700 27.3px/1.3 var(--serif);margin-bottom:14px}
 .cols p{color:var(--sub);word-break:keep-all}
 .more{display:inline-flex;align-items:center;min-height:44px;margin-top:22px;font-weight:600}
@@ -59,31 +63,31 @@ section{padding-block:clamp(56px,8vw,104px)}
 .two .big{font:700 clamp(21.3px,2.3vw,26.3px)/1.5 var(--serif);text-wrap:balance}
 .tiles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 32px;margin-top:24px}
 .tile img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px;outline:1px solid rgb(29 27 26/.1);outline-offset:-1px;transition:opacity .2s}
-#made .lead{padding-bottom:clamp(40px,5.2vw,64px)}
+#made .lead{padding-bottom:var(--mid)}
 #seminar-view .lead{padding-bottom:20px}
-.tabs{display:flex;gap:10px;margin-bottom:60px}
+.tabs{display:flex;gap:10px;margin-bottom:clamp(80px,7.5vw,96px)}
 .tabs a{display:flex;align-items:center;min-height:46px;padding:0 22px;border:1.5px solid var(--ink);border-radius:999px;font-size:16.3px;font-weight:600;color:var(--ink);white-space:nowrap;transition:background .2s,color .2s}
 .tabs a:hover{color:var(--red);border-color:var(--red)}
 .tabs a[aria-current]{background:var(--ink);border-color:var(--ink);color:#fff}
-.picks{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:40px clamp(36px,5vw,64px);margin-top:36px}
+.picks{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:40px clamp(36px,5vw,64px);margin-top:var(--mid)}
 .picks .big{grid-row:span 2;display:flex;flex-direction:column}
 .picks .big img{flex:1;height:0;min-height:0;aspect-ratio:auto;object-position:0 0}
 .tile h3{font:700 clamp(19.3px,2vw,24.3px)/1.4 var(--serif);margin-top:18px}
 .tile p{color:var(--sub)}
 .tile:hover img{opacity:.88}
 .tile:hover h3{color:var(--red)}
-.vow{font:700 clamp(25.3px,3.6vw,41.3px)/1.5 var(--serif);margin-top:32px;word-break:keep-all}
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(44px,7vw,88px);margin-top:clamp(36px,4.4vw,56px)}
-.duo>div{border-top:1.5px solid var(--ink);padding-top:22px}
+.vow{font:700 clamp(25.3px,3.6vw,41.3px)/1.5 var(--serif);margin-top:44px;word-break:keep-all}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(44px,7vw,88px);margin-top:clamp(64px,6.4vw,84px)}
+.duo>div{border-top:1.5px solid var(--ink);padding-top:28px}
 .who{color:var(--red);font-size:15.3px;font-weight:600;margin-bottom:8px}
-.duo h3{font:700 27.3px/1.4 var(--serif);margin-bottom:16px}
+.duo h3{font:700 27.3px/1.4 var(--serif);margin-bottom:32px}
 .duo dl>div{display:flex;justify-content:space-between;gap:24px;padding-block:16px;border-bottom:1px solid var(--line)}
 .duo dt{color:var(--sub);word-break:keep-all}
 .duo dd{flex:none;font-weight:700;white-space:nowrap}
 .show{padding-top:clamp(40px,5vw,64px)}
-.show .more{margin-top:32px}
+.show .more{margin-top:44px}
 .work .more{margin-top:clamp(36px,4.4vw,56px)}
-.works{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px 32px;align-items:start;margin-top:48px}
+.works{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px 32px;align-items:start;margin-top:var(--mid)}
 #seminar-view .works section{padding:0}
 .works .banner-out,.works .banner-in{grid-column:1/-1}
 .works .xbanner img,.works .poster img,.works .booklet img{width:auto;max-width:100%;max-height:620px}
@@ -120,7 +124,7 @@ h2.t{font-size:21.3px;font-weight:600;padding-bottom:20px;border-bottom:1px soli
 .rows>div{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 24px;padding-block:23px;border-bottom:1px solid var(--line)}
 .rows dt{font-weight:700;word-break:keep-all}
 .rows dd{word-break:keep-all}
-#made section,#seminar-view>section,#guide section,#send section{padding-block:clamp(36px,5vw,64px)}
+#made section,#seminar-view>section,#guide section,#send section{padding-block:var(--gap)}
 
 footer{border-top:1px solid var(--line);padding-block:40px 48px;color:var(--sub);font-size:14.3px}
 footer p{margin:0 0 10px;color:var(--ink)}
@@ -148,7 +152,7 @@ footer dt{color:var(--ink)}
  .float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:56px;height:56px}
  .works,.tiles,.picks{grid-template-columns:minmax(0,1fr)}
  .picks .big img{flex:none;height:auto;aspect-ratio:16/9}
- .tabs{gap:8px;margin-bottom:28px}
+ .tabs{gap:8px;margin-bottom:52px}
  .tabs a{padding:0 16px;font-size:15.3px}
  .duo{grid-template-columns:minmax(0,1fr)}
  .duo>div{padding-top:14px}
@@ -200,27 +204,24 @@ h1[tabindex]:focus{outline:none}
  .tag{margin-top:14px}
  .row{margin-top:26px;gap:26px}
  .btn{min-height:50px}
- #home-view section{padding-block:54px}
  .hero{padding-bottom:56px}
- .cols{gap:36px 20px;margin-top:28px}
- .cols>div,.duo>div{padding-top:18px}
+ .cols{gap:36px 20px;margin-top:var(--mid)}
+ .cols>div,.duo>div{padding-top:22px}
  .cols h3{margin-bottom:8px}
  .work .more{margin-top:24px}
- .show .more{margin-top:22px}
- .picks,.tiles{gap:48px;margin-top:28px}
+ .show .more{margin-top:36px}
+ .picks,.tiles{gap:48px;margin-top:var(--mid)}
  .tile h3{margin-top:14px;margin-bottom:2px}
- .vow{margin-top:26px;line-height:1.5}
- .duo{gap:60px}
- .duo h3{margin-bottom:12px}
+ .vow{margin-top:34px;line-height:1.5}
+ .duo{gap:60px;margin-top:48px}
+ .duo h3{margin-bottom:22px}
  .duo dl>div{padding-block:13px}
  .lead{padding-block:40px 38px;line-height:1.4}
- #made .lead{padding-bottom:36px}
- .tabs{margin-bottom:40px}
+ #made .lead{padding-bottom:var(--mid)}
+ .tabs{margin-bottom:56px}
  .grid div,.grid div:first-child{padding:20px 0}
  .grid h3{margin-bottom:6px}
  .grid div>span{line-height:1.7}
- #made section,#seminar-view>section{padding-block:48px}
- #guide section,#send section{padding-block:52px}
  h2.t{padding-bottom:16px}
  .intro{padding-block:28px}
  .rows>div{padding-block:17px}
@@ -229,8 +230,8 @@ h1[tabindex]:focus{outline:none}
 /* 영역을 한 칸씩 건너 옅은 바탕으로 나눕니다. */
 #home-view section:nth-of-type(odd),#guide section:nth-of-type(odd),#send section:nth-of-type(odd){background:#f1eee9;box-shadow:0 0 0 100vmax #f1eee9;clip-path:inset(0 -100vmax)}
 .who,.ask button{color:#bd3820}
-.grid{border-bottom:0;margin-bottom:clamp(36px,5vw,64px)}
-@media (max-width:640px){.grid{margin-bottom:0;padding-bottom:32px}}
+.grid{border-bottom:0;margin-bottom:var(--gap)}
+@media (max-width:640px){.grid{margin-bottom:0;padding-bottom:44px}}
 /* 주로 사 드리는 것: 품목을 두 칸으로 나란히 */
 .goods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid var(--line)}
 .goods>div{padding-block:36px}
@@ -361,7 +362,7 @@ body:has(#home-view:not([hidden])) .ja-head{display:none}
 </main>
 
 <main id="guide" class="wrap" hidden>
- <h1 class="lead" data-en="We turn your story into&lt;br&gt;websites, videos, words and print.">여러분의 이야기를<br>홈페이지와 영상,<br>글과 인쇄물로 만듭니다.</h1>
+ <h1 class="lead" data-en="We turn your story into&lt;br&gt;websites, videos,&lt;br&gt;words and print.">여러분의 이야기를<br>홈페이지와 영상,<br>글과 인쇄물로 만듭니다.</h1>
  <div class="grid">
   <div><span>1</span><h3 data-en="Websites">홈페이지</h3><p data-en="We build the pages you need, from introduction and news to contact.">소개와 소식, 문의까지 필요한 화면을 만듭니다.</p></div>
   <div><span>2</span><h3 data-en="Videos">소개 영상</h3><p data-en="We show what you do in a short, simple way.">하시는 일을 짧고 쉽게 보여 줍니다.</p></div>
