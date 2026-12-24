@@ -43,10 +43,10 @@ h2.label::before,h2.t::before{content:'';display:inline-block;width:5px;height:1
 .btn:hover{background:var(--red);border-color:var(--red);color:#fff}
 @media(prefers-reduced-motion:no-preference){
  .name .to{animation:reach 1.3s cubic-bezier(.2,.75,.2,1) both}
- .name .dot{animation:show .5s .85s both}
+ .name .dot{animation:show .5s .85s both,blink .6s 1.6s ease-in-out}
 }
 @keyframes reach{from{transform:translateX(.62em);opacity:.25}}
-@keyframes show{from{opacity:0}}
+@keyframes show{from{opacity:0}} @keyframes blink{50%{opacity:0}}
 
 section{padding-block:clamp(56px,8vw,104px)}
 /* --gap: 바탕색이 바뀌는 곳의 위아래 여백. 모든 화면이 이 값 하나를 씁니다. */
@@ -311,7 +311,7 @@ body:has(#home-view:not([hidden])) .ja-head{display:none}
    <div><p class="who" data-en="Person 1">사람 1</p><h3 data-en="Plans content and designs it">콘텐츠를 기획하고 디자인합니다</h3><dl>
     <div><dt data-en="Content marketing">콘텐츠 마케팅</dt><dd data-en="10+ years">10년 이상</dd></div>
     <div><dt data-en="Print design (POP displays, brochures)">편집 디자인(POP, 브로셔 등 인쇄물)</dt><dd data-en="7 years">7년</dd></div>
-    <div><dt data-en="Naver Smart Store setup, Shopify setup and operation">네이버 스마트스토어 구축, 쇼피파이 구축과 운영</dt><dd data-en="5 years">5년</dd></div>
+    <div><dt data-en="Naver Smart Store setup, Shopify setup and operation">네이버 스마트스토어, 쇼피파이 구축과 운영</dt><dd data-en="5 years">5년</dd></div>
     <div><dt data-en="Cosmetics B2B">화장품 B2B 실무</dt><dd data-en="5 years">5년</dd></div>
    </dl></div>
    <div><p class="who" data-en="Person 2">사람 2</p><h3 data-en="Builds websites and software">홈페이지와 프로그램을 만듭니다</h3><dl>
