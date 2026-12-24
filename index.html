@@ -126,6 +126,9 @@ h2.t{font-size:21.3px;font-weight:600;padding-bottom:20px;border-bottom:1px soli
 .rows>div{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 24px;padding-block:23px;border-bottom:1px solid var(--line)}
 .rows dt{font-weight:700;word-break:keep-all}
 .rows dd{word-break:keep-all}
+.dots{list-style:none;margin:0;padding:0}
+.dots li{position:relative;padding-left:14px;text-wrap:pretty}
+.dots li::before{content:"";position:absolute;left:1px;top:.75em;width:4px;height:4px;border-radius:50%;background:var(--sub)}
 #made section,#seminar-view>section,#guide section,#send section{padding-block:var(--gap)}
 
 footer{border-top:1px solid var(--line);padding-block:40px 48px;color:var(--sub);font-size:14.3px}
@@ -415,10 +418,10 @@ body:has(#home-view:not([hidden])) .ja-head{display:none}
   <div><dt data-en="Send">배송</dt><dd data-en="We pack it, ship it by EMS, and send you the tracking number.">포장해서 EMS로 보내고, 배송 조회 번호를 드립니다.</dd></div>
 </dl></section>
  <section><h2 class="t" data-en="Before we send">보내기 전에 알아 두실 점</h2><dl class="rows">
-  <div><dt data-en="Cost">비용</dt><dd data-en="Product + service fee + all shipping + payment fee&lt;br&gt;Service fee: 10% of product price (min. KRW 10,000)&lt;br&gt;Price: sale price on quote date (savings refunded)&lt;br&gt;Exchange rate: the day you pay&lt;br&gt;If the price changes or it sells out, we tell you first and refund if you prefer">제품값 + 대행 수수료 + 한국·해외 배송비 + 결제 수수료<br>대행 수수료: 제품값의 10% (최소 10,000원)<br>제품값: 견적일 할인가 (더 싸게 사면 차액 환불)<br>환율: 입금일 기준<br>가격이 바뀌거나 품절되면 먼저 알리고, 원하시면 환불</dd></div>
+  <div><dt data-en="Cost">비용</dt><dd><ul class="dots"><li data-en="Product + service fee + all shipping + payment fee">제품값 + 대행 수수료 + 한국·해외 배송비 + 결제 수수료</li><li data-en="Service fee: 10% of product price (min. KRW 10,000)">대행 수수료: 제품값의 10% (최소 10,000원)</li><li data-en="Price: sale price on quote date (savings refunded)">제품값: 견적일 할인가 (더 싸게 사면 차액 환불)</li><li data-en="Exchange rate: the day you pay">환율: 입금일 기준</li><li data-en="If the price changes or it sells out, we tell you first and refund if you prefer">가격이 바뀌거나 품절되면 먼저 알리고, 원하시면 환불</li></ul></dd></div>
   <div><dt data-en="Customs">관세와 세금</dt><dd data-en="Import duty and tax are paid by the receiver.">받는 나라에서 붙는 관세와 세금은 받는&nbsp;분이 내십니다.</dd></div>
   <div><dt data-en="Limits">보내기 어려운&nbsp;것</dt><dd data-en="Flammable items, such as perfume or spray, and items your country does not allow.">향수나 스프레이처럼 불이 붙기 쉬운 것, 받는 나라에서 막는 것은 보내기 어렵습니다.</dd></div>
-   <div><dt data-en="B2B terms">B2B 거래 조건</dt><dd data-en="T/T (bank transfer), FCA (EXW on request)&lt;br&gt;We: export declaration, handover to carrier in Korea&lt;br&gt;You: international shipping, import clearance">결제 T/T(은행 송금), 인도 조건 FCA (EXW 가능)<br>저희: 수출 신고, 한국 내 운송사 인도<br>사는&nbsp;분: 국제 운송, 수입 통관</dd></div>
+   <div><dt data-en="B2B terms">B2B 거래 조건</dt><dd><ul class="dots"><li data-en="T/T (bank transfer), FCA (EXW on request)">결제 T/T(은행 송금), 인도 조건 FCA (EXW 가능)</li><li data-en="Gadata: export declaration, handover to carrier in Korea">수출 신고, 한국 내 운송사 인도는 가:닿다가 맡습니다</li><li data-en="Buyer: international shipping, import clearance">국제 운송, 수입 통관은 주문하신 회사가 맡습니다</li></ul></dd></div>
 </dl></section>
  <section><button class="btn" data-talk id="talk-send" data-en="Chat with us">채널톡으로 상담하기</button></section>
 </main>
