@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>가:닿다</title>
+<meta name="description" content="가:닿다는 개인과 단체의 홈페이지, 소개 영상, 소개 글, 인쇄물 디자인을 만들고, 한국 제품을 대신 사서 해외로 보내 드립니다.">
+<meta name="claude:search" content="가:닿다(Gadata)의 회사 소개 웹페이지 초안. 개인과 단체의 홈페이지, 소개 영상, 소개 글 제작을 소개하고 진행 순서와 결제 기준을 안내한다. 한국 제품을 대신 사서 해외로 보내는 구매 대행도 소개한다. 연회색 바탕에 검정 명조 큰 글자와 붉은 쌍점을 쓴 화면이며, 첫 화면, 함께한 일, 작업 안내, 한국에서 보내기 네 화면으로 되어 있다.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{color-scheme:light;--bg:#faf9f7;--ink:#141211;--sub:#2e2a27;--line:#d8d4cf;--red:#cb3f26;--serif:'Gowun Batang','Nanum Myeongjo',serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+html{overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16.3px/1.7 Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ol,dl,dd{margin:0;padding:0}
+:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.wrap{max-width:1160px;margin:auto;padding-inline:clamp(20px,5vw,56px)}
+header{display:flex;align-items:center;justify-content:space-between;height:76px}
+header b{font:700 20.3px var(--serif)}
+header nav{display:flex;gap:clamp(16px,3vw,34px);font-size:15.3px;font-weight:600}
+#lang{flex:none;min-height:44px;padding:0 4px;border:0;background:none;color:var(--red);font:inherit;font-size:15.3px;font-weight:600;cursor:pointer}
+/* 글자 옆 누르는 자리 4px만큼 밀어, 오른쪽 끝을 본문 끝에 맞춥니다. */
+#lang{margin-right:-4px}
+#lang:hover{color:var(--ink)}
+header nav{margin-left:auto;margin-right:clamp(16px,3vw,34px)}
+header nav a{white-space:nowrap;display:flex;align-items:center;min-height:44px}
+header nav a,.more{position:relative}
+header nav a[aria-current]::after,.more::after{content:"";position:absolute;left:0;right:0;top:35px;height:2px;background:var(--red)}
+.dot{color:var(--red)}
+.label{color:var(--sub);font-size:15.3px;font-weight:500}
+h2.label{color:var(--ink);font-size:20.3px;font-weight:600}
+h2.label::before,h2.t::before{content:'';display:inline-block;width:5px;height:16px;margin-right:12px;vertical-align:-2px;background:radial-gradient(circle at 50% 2.5px,var(--red) 2.5px,transparent 3px),radial-gradient(circle at 50% 13.5px,var(--red) 2.5px,transparent 3px)}
+
+/* 첫 화면 */
+.hero{padding-block:clamp(56px,11vh,120px) clamp(72px,12vh,130px)}
+.name{font:700 clamp(83.3px,23vw,285.3px)/1.12 var(--serif);letter-spacing:-.05em;margin-left:-.03em;white-space:nowrap}
+.name span{display:inline-block}
+.name .dot{margin-inline:.02em .06em;letter-spacing:0}
+.tag{font:400 clamp(24.3px,4.1vw,45.3px)/1.45 var(--serif);margin-top:clamp(20px,3vw,38px)}
+.row{display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:space-between;margin-top:clamp(30px,4vw,52px)}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 30px;border:1.5px solid var(--ink);border-radius:999px;background:var(--ink);color:#fff;font:600 16.3px Pretendard,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+@media(prefers-reduced-motion:no-preference){
+ .name .to{animation:reach 1.3s cubic-bezier(.2,.75,.2,1) both}
+ .name .dot{animation:show .5s .85s both}
+}
+@keyframes reach{from{transform:translateX(.62em);opacity:.25}}
+@keyframes show{from{opacity:0}}
+
+section{padding-block:clamp(56px,8vw,104px)}
+#home-view section{padding-block:clamp(36px,5.4vw,70px)}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:36px}
+.cols>div{border-top:1.5px solid var(--ink);padding-top:22px}
+.cols h3{font:700 27.3px/1.3 var(--serif);margin-bottom:14px}
+.cols p{color:var(--sub);word-break:keep-all}
+.more{display:inline-flex;align-items:center;min-height:44px;margin-top:22px;font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 32px}
+.two .big{font:700 clamp(21.3px,2.3vw,26.3px)/1.5 var(--serif);text-wrap:balance}
+.tiles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 32px;margin-top:24px}
+.tile img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px;outline:1px solid rgb(29 27 26/.1);outline-offset:-1px;transition:opacity .2s}
+#made .lead{padding-bottom:clamp(40px,5.2vw,64px)}
+#seminar-view .lead{padding-bottom:20px}
+.tabs{display:flex;gap:10px;margin-bottom:60px}
+.tabs a{display:flex;align-items:center;min-height:46px;padding:0 22px;border:1.5px solid var(--ink);border-radius:999px;font-size:16.3px;font-weight:600;color:var(--ink);white-space:nowrap;transition:background .2s,color .2s}
+.tabs a:hover{color:var(--red);border-color:var(--red)}
+.tabs a[aria-current]{background:var(--ink);border-color:var(--ink);color:#fff}
+.picks{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:40px clamp(36px,5vw,64px);margin-top:36px}
+.picks .big{grid-row:span 2;display:flex;flex-direction:column}
+.picks .big img{flex:1;height:0;min-height:0;aspect-ratio:auto;object-position:0 0}
+.tile h3{font:700 clamp(19.3px,2vw,24.3px)/1.4 var(--serif);margin-top:18px}
+.tile p{color:var(--sub)}
+.tile:hover img{opacity:.88}
+.tile:hover h3{color:var(--red)}
+.vow{font:700 clamp(25.3px,3.6vw,41.3px)/1.5 var(--serif);margin-top:32px;word-break:keep-all}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(44px,7vw,88px);margin-top:clamp(36px,4.4vw,56px)}
+.duo>div{border-top:1.5px solid var(--ink);padding-top:22px}
+.who{color:var(--red);font-size:15.3px;font-weight:600;margin-bottom:8px}
+.duo h3{font:700 27.3px/1.4 var(--serif);margin-bottom:16px}
+.duo dl>div{display:flex;justify-content:space-between;gap:24px;padding-block:16px;border-bottom:1px solid var(--line)}
+.duo dt{color:var(--sub);word-break:keep-all}
+.duo dd{flex:none;font-weight:700;white-space:nowrap}
+.show{padding-top:clamp(40px,5vw,64px)}
+.show .more{margin-top:32px}
+.work .more{margin-top:clamp(36px,4.4vw,56px)}
+.works{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px 32px;align-items:start;margin-top:48px}
+#seminar-view .works section{padding:0}
+.works .banner-out,.works .banner-in{grid-column:1/-1}
+.works .xbanner img,.works .poster img,.works .booklet img{width:auto;max-width:100%;max-height:620px}
+.works h3{font-size:16.3px;font-weight:600;margin-bottom:16px}
+.works img{display:block;width:100%;height:auto}
+.made li+li{border-top:1px solid var(--line)}
+.made a,.made button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding-block:22px}
+.made li:first-child a{padding-top:0}
+.made h3{font:700 clamp(21.3px,2.3vw,26.3px)/1.4 var(--serif)}
+.made p{grid-column:1;color:var(--sub)}
+.made i{grid-area:1/2;font-style:normal;font-size:19.3px;color:var(--red);transition:transform .2s}
+.ask button{all:unset;cursor:pointer;color:var(--red);font:700 clamp(25.3px,3.4vw,39.3px)/1.3 var(--serif);margin-block:20px 16px;min-height:44px;padding-block:6px;box-sizing:border-box}
+p,dd,dt,h1,h2,h3{word-break:keep-all;text-wrap:pretty}
+header>a{display:inline-flex;align-items:center;min-height:44px}
+.ask button:focus-visible{outline:2px solid var(--red);outline-offset:6px}
+.ask button i{font-style:normal;display:inline-block;transition:transform .3s}
+.ask button:hover i{transform:translateX(.2em)}
+.ask p{max-width:34em}
+
+/* 작업 안내 */
+.lead{text-wrap:balance}
+.lead{font:700 clamp(33.3px,5.8vw,65.3px)/1.32 var(--serif);padding-block:clamp(40px,7vw,84px) clamp(40px,6vw,72px)}
+.grid{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border-block:1px solid var(--ink)}
+.grid div{padding:22px 26px 38px;border-left:1px solid var(--line)}
+.grid div:first-child{border:0;padding-left:0}
+.grid div>span{color:var(--red);display:block;margin-bottom:clamp(28px,6vw,76px)}
+.grid h3{font-size:20.3px;font-weight:600;margin-bottom:10px}
+.grid p,.note{color:var(--sub);word-break:keep-all}
+.note{margin-top:22px}
+/* 설명글은 위아래 여백을 같게 두고 표를 시작합니다. */
+.intro{margin-top:0;padding-block:36px;border-bottom:1px solid var(--line)}
+h2.t{font-size:21.3px;font-weight:600;padding-bottom:20px;border-bottom:1px solid var(--ink)}
+.rows>div{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 24px;padding-block:23px;border-bottom:1px solid var(--line)}
+.rows dt{font-weight:700;word-break:keep-all}
+.rows dd{word-break:keep-all}
+#made section,#seminar-view>section,#guide section,#send section{padding-block:clamp(36px,5vw,64px)}
+
+footer{border-top:1px solid var(--line);padding-block:40px 48px;color:var(--sub);font-size:14.3px}
+footer p{margin:0 0 10px;color:var(--ink)}
+footer dl{display:flex;flex-wrap:wrap;gap:6px 28px;margin:0}
+footer dl div{display:flex;gap:8px}
+footer dt,footer dd{margin:0}
+footer dt{color:var(--ink)}
+/* 따라다니는 상담 아이콘 */
+.float{position:fixed;z-index:5;right:max(24px,env(safe-area-inset-right));bottom:calc(24px + env(safe-area-inset-bottom));width:60px;height:60px;padding:0;border:0;border-radius:999px;background:var(--red);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 28px rgb(29 27 26/.16);transition:background .2s,transform .15s}
+.float:hover{background:var(--ink)}
+.float:active{transform:scale(.95)}
+.float svg{width:28px;height:28px}
+#to-top{position:fixed;z-index:5;right:max(30px,env(safe-area-inset-right));bottom:calc(98px + env(safe-area-inset-bottom));width:48px;height:48px;padding:0;border:0;border-radius:999px;background:#e8e4de;color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:opacity .2s,visibility .2s,color .2s,background .2s}
+#to-top:not(.on){opacity:0;visibility:hidden}
+#to-top:hover{background:var(--ink);color:#fff}
+#to-top svg{width:22px;height:22px}
+#say{position:fixed;z-index:6;left:50%;bottom:104px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);background:var(--ink);color:#fff;padding:14px 22px;border-radius:8px;font-size:15.3px}
+[hidden]{display:none!important}
+@media(max-width:640px){
+ footer{padding-bottom:104px}
+ header{display:grid;grid-template-columns:1fr auto;height:auto;padding-block:12px 8px}
+ header nav{grid-row:2;grid-column:1/-1;margin:0;gap:12px;justify-content:space-between;font-size:14.3px}
+ #lang{font-size:14.3px;padding-right:0;margin-right:0}
+ #to-top{right:20px;bottom:calc(84px + env(safe-area-inset-bottom))}
+ .float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:56px;height:56px}
+ .works,.tiles,.picks{grid-template-columns:minmax(0,1fr)}
+ .picks .big img{flex:none;height:auto;aspect-ratio:16/9}
+ .tabs{gap:8px;margin-bottom:28px}
+ .tabs a{padding:0 16px;font-size:15.3px}
+ .duo{grid-template-columns:minmax(0,1fr)}
+ .duo>div{padding-top:14px}
+ .duo h3{font-size:21.3px}
+ .cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
+ .cols>div{padding-top:14px}
+ .cols h3{font-size:21.3px;margin-bottom:8px}
+ .two{grid-template-columns:minmax(0,1fr)}
+ .grid{grid-auto-flow:row;grid-template-columns:minmax(0,1fr)}
+ .grid div,.grid div:first-child{border:0;padding:20px 0;display:grid;grid-template-columns:34px minmax(0,1fr)}
+ .grid div+div{border-top:1px solid var(--line)}
+ .grid div>span{margin:0;grid-row:span 2;line-height:1.9}
+ .rows>div{grid-template-columns:minmax(0,104px) minmax(0,1fr);gap:4px 14px}
+}
+h1[tabindex]:focus{outline:none}
+/* 첫 화면의 "닿다"와 같은 움직임: 오른쪽에서 다가와 자리에 닿습니다. */
+.lead{overflow-x:clip}
+.line{display:block;animation:reach-line 1.3s cubic-bezier(.2,.75,.2,1) calc(var(--i)*.12s) both}
+@keyframes reach-line{from{transform:translateX(1.2em);opacity:.25}}
+/* 작업 안내와 한국에서 보내기: 첫 줄은 그대로 있고, 다음 줄부터 하나씩 들어옵니다. */
+#guide .line,#send .line{animation-name:reach-next;animation-delay:calc(var(--i)*.55s - .3s)}
+#guide .line:first-child,#send .line:first-child{animation:none}
+@keyframes reach-next{from{transform:translateX(1.2em);opacity:0}}
+/* 함께한 일: "함께한"은 그대로 있고 "일"만 다가옵니다. */
+#made .line{animation:none}
+.reach{display:inline-block}
+.line .reach{animation:reach-line 1.3s cubic-bezier(.2,.75,.2,1) both}
+@media (prefers-reduced-motion:reduce){.line,#guide .line,#send .line,.line .reach{animation:none}}
+@media (max-width:720px){footer dl{flex-direction:column;gap:4px}}
+@media (min-width:1240px){footer dl{justify-content:space-between;column-gap:16px}}
+/* 휴대폰 글자 크기: PC보다 조금씩 작게 */
+@media (max-width:640px){
+ body,.btn,.works h3{font-size:15.3px}
+ header b{font-size:19.3px}
+ .label,.who,#say,.tabs a{font-size:14.3px}
+ header nav,#lang{font-size:13.8px}
+ .grid h3{font-size:17.3px}
+ h2.label,h2.t{font-size:20.3px;font-weight:700}
+ .tag{font-size:22.3px}
+ .cols h3,.duo h3,.two .big{font-size:19.3px}
+ .tile h3{font-size:18.3px}
+ .vow,.ask button{font-size:22.8px}
+ .lead{font-size:29.8px}
+ .name{font-size:clamp(74px,21vw,134px)}
+ footer{font-size:13.3px}
+ /* 휴대폰 여백과 줄 간격 */
+ body{line-height:1.68}
+ .hero{padding-block:44px 40px}
+ .tag{margin-top:14px}
+ .row{margin-top:26px;gap:26px}
+ .btn{min-height:50px}
+ #home-view section{padding-block:54px}
+ .hero{padding-bottom:56px}
+ .cols{gap:36px 20px;margin-top:28px}
+ .cols>div,.duo>div{padding-top:18px}
+ .cols h3{margin-bottom:8px}
+ .work .more{margin-top:24px}
+ .show .more{margin-top:22px}
+ .picks,.tiles{gap:48px;margin-top:28px}
+ .tile h3{margin-top:14px;margin-bottom:2px}
+ .vow{margin-top:26px;line-height:1.5}
+ .duo{gap:60px}
+ .duo h3{margin-bottom:12px}
+ .duo dl>div{padding-block:13px}
+ .lead{padding-block:40px 38px;line-height:1.4}
+ #made .lead{padding-bottom:36px}
+ .tabs{margin-bottom:40px}
+ .grid div,.grid div:first-child{padding:20px 0}
+ .grid h3{margin-bottom:6px}
+ .grid div>span{line-height:1.7}
+ #made section,#seminar-view>section{padding-block:48px}
+ #guide section,#send section{padding-block:52px}
+ h2.t{padding-bottom:16px}
+ .intro{padding-block:28px}
+ .rows>div{padding-block:17px}
+ footer dl{gap:8px}
+}
+/* 영역을 한 칸씩 건너 옅은 바탕으로 나눕니다. */
+#home-view section:nth-of-type(odd),#guide section:nth-of-type(odd),#send section:nth-of-type(odd){background:#f1eee9;box-shadow:0 0 0 100vmax #f1eee9;clip-path:inset(0 -100vmax)}
+.who,.ask button{color:#bd3820}
+.grid{border-bottom:0;margin-bottom:clamp(36px,5vw,64px)}
+@media (max-width:640px){.grid{margin-bottom:0;padding-bottom:32px}}
+/* 주로 사 드리는 것: 품목을 두 칸으로 나란히 */
+.goods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.goods>div{padding-block:36px}
+.goods>div+div{border-left:1px solid var(--line);padding-left:32px}
+.goods h3{font:700 27.3px/1.3 var(--serif);margin-bottom:18px}
+.goods ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 26px}
+.goods-note{margin-top:24px;font-weight:600}
+@media (max-width:640px){
+ .goods>div{padding-block:26px}
+ .goods>div+div{padding-left:20px}
+ html[lang=en] .goods{grid-template-columns:minmax(0,1.16fr) minmax(0,1fr)}
+ .goods h3{font-size:19.3px;margin-bottom:12px}
+ .goods ul{flex-direction:column;gap:4px}
+ .goods-note{margin-top:20px}
+}
+/* 자개 */
+/* 자개 결의 자음과 모음이 한 가지 색으로 비칩니다. 첫 화면의 가:닿다 영역, 모든 화면의 메뉴 칸과 맨 아래 칸에 있습니다. 진하기는 opacity로 바꿉니다. */
+body,.hero,footer{position:relative}
+.ja{--u:clamp(7px,1vw,14px);position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:.15}
+.ja>svg{position:absolute;overflow:visible;fill:url(#nacre)}
+.hero .ja{inset:-76px auto 0 calc(50% - 50vw);width:100vw}
+.ja-head{bottom:auto;height:220px}
+body:has(#home-view:not([hidden])) .ja-head{display:none}
+@media (max-width:640px){
+ .hero .ja{top:-108px}
+ .hero .ja>svg:nth-of-type(1){left:71%!important;top:128px!important;transform:scale(.72)!important;transform-origin:0 0}
+ .hero .ja>svg:nth-of-type(2),.hero .ja>svg:nth-of-type(7),.hero .ja>svg:nth-of-type(8){display:none}
+ .ja-head>svg:nth-of-type(1){display:none}
+ .ja-head>svg:nth-of-type(4){left:84%!important;top:112px!important}
+ footer .ja>svg:nth-of-type(4){left:80%!important;top:66%!important}
+ footer .ja>svg:nth-of-type(6){left:74%!important;top:12%!important}
+}
+/* 끝 */
+</style></head><body>
+<!-- 자개 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="nacre" width="600" height="600" patternUnits="userSpaceOnUse"><g stroke="#fff" stroke-width="2.5" stroke-opacity=".8"><path fill="#dcd4c8" d="M-56 -75L-16 -51L-89 28Z"/><path fill="#dcd4c8" d="M-16 -51L-15 -23L-89 28Z"/><path fill="#dcd4c8" d="M-89 28L-15 -23L-6 55Z"/><path fill="#d0c6b8" d="M-89 28L-6 55L-97 77Z"/><path fill="#c9beae" d="M-97 77L-6 55L-59 145Z"/><path fill="#d0c6b8" d="M-6 55L-25 144L-59 145Z"/><path fill="#cdc3b4" d="M-59 145L-25 144L24 242Z"/><path fill="#cdc3b4" d="M-59 145L24 242L-47 224Z"/><path fill="#cdc3b4" d="M-47 224L24 242L-90 295Z"/><path fill="#cdc3b4" d="M24 242L15 284L-90 295Z"/><path fill="#d3c9bb" d="M-90 295L15 284L2 362Z"/><path fill="#d3c9bb" d="M-90 295L2 362L-101 371Z"/><path fill="#cdc3b4" d="M-101 371L2 362L-89 472Z"/><path fill="#d8cfc2" d="M2 362L-19 428L-89 472Z"/><path fill="#dcd4c8" d="M-89 472L-19 428L-16 549Z"/><path fill="#c6baa9" d="M-89 472L-16 549L-56 525Z"/><path fill="#dcd4c8" d="M-56 525L-16 549L-89 628Z"/><path fill="#dcd4c8" d="M-16 549L-15 577L-89 628Z"/><path fill="#dcd4c8" d="M-89 628L-15 577L-6 655Z"/><path fill="#d0c6b8" d="M-89 628L-6 655L-97 677Z"/><path fill="#d3c9bb" d="M-16 -51L73 -98L94 17Z"/><path fill="#dcd4c8" d="M-16 -51L94 17L-15 -23Z"/><path fill="#dcd4c8" d="M-15 -23L94 17L-6 55Z"/><path fill="#c2b6a5" d="M94 17L92 58L-6 55Z"/><path fill="#cdc3b4" d="M-6 55L92 58L64 157Z"/><path fill="#d3c9bb" d="M-6 55L64 157L-25 144Z"/><path fill="#d8cfc2" d="M-25 144L64 157L24 242Z"/><path fill="#d0c6b8" d="M64 157L88 245L24 242Z"/><path fill="#d8cfc2" d="M24 242L88 245L97 276Z"/><path fill="#d0c6b8" d="M24 242L97 276L15 284Z"/><path fill="#cdc3b4" d="M15 284L97 276L2 362Z"/><path fill="#d8cfc2" d="M97 276L81 385L2 362Z"/><path fill="#dcd4c8" d="M2 362L81 385L75 432Z"/><path fill="#d3c9bb" d="M2 362L75 432L-19 428Z"/><path fill="#d8cfc2" d="M-19 428L75 432L-16 549Z"/><path fill="#c2b6a5" d="M75 432L73 502L-16 549Z"/><path fill="#d3c9bb" d="M-16 549L73 502L94 617Z"/><path fill="#dcd4c8" d="M-16 549L94 617L-15 577Z"/><path fill="#dcd4c8" d="M-15 577L94 617L-6 655Z"/><path fill="#c2b6a5" d="M94 617L92 658L-6 655Z"/><path fill="#d8cfc2" d="M73 -98L168 -101L94 17Z"/><path fill="#d0c6b8" d="M168 -101L175 21L94 17Z"/><path fill="#d8cfc2" d="M94 17L175 21L153 64Z"/><path fill="#c6baa9" d="M94 17L153 64L92 58Z"/><path fill="#dcd4c8" d="M92 58L153 64L64 157Z"/><path fill="#d8cfc2" d="M153 64L173 154L64 157Z"/><path fill="#c9beae" d="M64 157L173 154L172 245Z"/><path fill="#cdc3b4" d="M64 157L172 245L88 245Z"/><path fill="#dcd4c8" d="M88 245L172 245L97 276Z"/><path fill="#d3c9bb" d="M172 245L150 295L97 276Z"/><path fill="#d3c9bb" d="M97 276L150 295L156 371Z"/><path fill="#c6baa9" d="M97 276L156 371L81 385Z"/><path fill="#c9beae" d="M81 385L156 371L75 432Z"/><path fill="#d0c6b8" d="M156 371L131 439L75 432Z"/><path fill="#d0c6b8" d="M75 432L131 439L168 499Z"/><path fill="#c9beae" d="M75 432L168 499L73 502Z"/><path fill="#d8cfc2" d="M73 502L168 499L94 617Z"/><path fill="#d0c6b8" d="M168 499L175 621L94 617Z"/><path fill="#d8cfc2" d="M94 617L175 621L153 664Z"/><path fill="#c6baa9" d="M94 617L153 664L92 658Z"/><path fill="#cdc3b4" d="M168 -101L215 -72L199 7Z"/><path fill="#d0c6b8" d="M168 -101L199 7L175 21Z"/><path fill="#d3c9bb" d="M175 21L199 7L153 64Z"/><path fill="#dcd4c8" d="M199 7L212 77L153 64Z"/><path fill="#d8cfc2" d="M153 64L212 77L223 141Z"/><path fill="#cdc3b4" d="M153 64L223 141L173 154Z"/><path fill="#d8cfc2" d="M173 154L223 141L172 245Z"/><path fill="#d8cfc2" d="M223 141L253 208L172 245Z"/><path fill="#c2b6a5" d="M172 245L253 208L220 283Z"/><path fill="#c6baa9" d="M172 245L220 283L150 295Z"/><path fill="#c9beae" d="M150 295L220 283L156 371Z"/><path fill="#d0c6b8" d="M220 283L233 362L156 371Z"/><path fill="#c9beae" d="M156 371L233 362L217 464Z"/><path fill="#d8cfc2" d="M156 371L217 464L131 439Z"/><path fill="#d0c6b8" d="M131 439L217 464L168 499Z"/><path fill="#d8cfc2" d="M217 464L215 528L168 499Z"/><path fill="#cdc3b4" d="M168 499L215 528L199 607Z"/><path fill="#d0c6b8" d="M168 499L199 607L175 621Z"/><path fill="#d3c9bb" d="M175 621L199 607L153 664Z"/><path fill="#dcd4c8" d="M199 607L212 677L153 664Z"/><path fill="#c9beae" d="M215 -72L313 -49L199 7Z"/><path fill="#dcd4c8" d="M313 -49L323 -23L199 7Z"/><path fill="#d0c6b8" d="M199 7L323 -23L275 60Z"/><path fill="#c2b6a5" d="M199 7L275 60L212 77Z"/><path fill="#c2b6a5" d="M212 77L275 60L223 141Z"/><path fill="#c2b6a5" d="M275 60L315 157L223 141Z"/><path fill="#d0c6b8" d="M223 141L315 157L285 215Z"/><path fill="#c9beae" d="M223 141L285 215L253 208Z"/><path fill="#d3c9bb" d="M253 208L285 215L220 283Z"/><path fill="#c6baa9" d="M285 215L282 298L220 283Z"/><path fill="#d8cfc2" d="M220 283L282 298L274 386Z"/><path fill="#dcd4c8" d="M220 283L274 386L233 362Z"/><path fill="#c9beae" d="M233 362L274 386L217 464Z"/><path fill="#c2b6a5" d="M274 386L323 476L217 464Z"/><path fill="#c6baa9" d="M217 464L323 476L313 551Z"/><path fill="#d3c9bb" d="M217 464L313 551L215 528Z"/><path fill="#c9beae" d="M215 528L313 551L199 607Z"/><path fill="#dcd4c8" d="M313 551L323 577L199 607Z"/><path fill="#d0c6b8" d="M199 607L323 577L275 660Z"/><path fill="#c2b6a5" d="M199 607L275 660L212 677Z"/><path fill="#dcd4c8" d="M313 -49L365 -103L348 -12Z"/><path fill="#dcd4c8" d="M313 -49L348 -12L323 -23Z"/><path fill="#c6baa9" d="M323 -23L348 -12L275 60Z"/><path fill="#c6baa9" d="M348 -12L402 91L275 60Z"/><path fill="#d0c6b8" d="M275 60L402 91L370 175Z"/><path fill="#d0c6b8" d="M275 60L370 175L315 157Z"/><path fill="#dcd4c8" d="M315 157L370 175L285 215Z"/><path fill="#c6baa9" d="M370 175L382 243L285 215Z"/><path fill="#c2b6a5" d="M285 215L382 243L363 282Z"/><path fill="#cdc3b4" d="M285 215L363 282L282 298Z"/><path fill="#d3c9bb" d="M282 298L363 282L274 386Z"/><path fill="#c2b6a5" d="M363 282L372 354L274 386Z"/><path fill="#d8cfc2" d="M274 386L372 354L368 476Z"/><path fill="#cdc3b4" d="M274 386L368 476L323 476Z"/><path fill="#c9beae" d="M323 476L368 476L313 551Z"/><path fill="#cdc3b4" d="M368 476L365 497L313 551Z"/><path fill="#dcd4c8" d="M313 551L365 497L348 588Z"/><path fill="#dcd4c8" d="M313 551L348 588L323 577Z"/><path fill="#c6baa9" d="M323 577L348 588L275 660Z"/><path fill="#c6baa9" d="M348 588L402 691L275 660Z"/><path fill="#d0c6b8" d="M365 -103L424 -76L348 -12Z"/><path fill="#dcd4c8" d="M424 -76L424 -19L348 -12Z"/><path fill="#c2b6a5" d="M348 -12L424 -19L466 67Z"/><path fill="#c2b6a5" d="M348 -12L466 67L402 91Z"/><path fill="#d0c6b8" d="M402 91L466 67L370 175Z"/><path fill="#d3c9bb" d="M466 67L438 127L370 175Z"/><path fill="#d3c9bb" d="M370 175L438 127L477 221Z"/><path fill="#c9beae" d="M370 175L477 221L382 243Z"/><path fill="#d8cfc2" d="M382 243L477 221L363 282Z"/><path fill="#d3c9bb" d="M477 221L433 275L363 282Z"/><path fill="#d0c6b8" d="M363 282L433 275L425 356Z"/><path fill="#cdc3b4" d="M363 282L425 356L372 354Z"/><path fill="#d0c6b8" d="M372 354L425 356L368 476Z"/><path fill="#d8cfc2" d="M425 356L460 430L368 476Z"/><path fill="#cdc3b4" d="M368 476L460 430L424 524Z"/><path fill="#cdc3b4" d="M368 476L424 524L365 497Z"/><path fill="#d0c6b8" d="M365 497L424 524L348 588Z"/><path fill="#dcd4c8" d="M424 524L424 581L348 588Z"/><path fill="#c2b6a5" d="M348 588L424 581L466 667Z"/><path fill="#c2b6a5" d="M348 588L466 667L402 691Z"/><path fill="#c6baa9" d="M424 -76L544 -75L511 28Z"/><path fill="#dcd4c8" d="M424 -76L511 28L424 -19Z"/><path fill="#d8cfc2" d="M424 -19L511 28L466 67Z"/><path fill="#d3c9bb" d="M511 28L503 77L466 67Z"/><path fill="#c6baa9" d="M466 67L503 77L541 145Z"/><path fill="#dcd4c8" d="M466 67L541 145L438 127Z"/><path fill="#c2b6a5" d="M438 127L541 145L477 221Z"/><path fill="#cdc3b4" d="M541 145L553 224L477 221Z"/><path fill="#c6baa9" d="M477 221L553 224L510 295Z"/><path fill="#cdc3b4" d="M477 221L510 295L433 275Z"/><path fill="#c2b6a5" d="M433 275L510 295L425 356Z"/><path fill="#c6baa9" d="M510 295L499 371L425 356Z"/><path fill="#c6baa9" d="M425 356L499 371L511 472Z"/><path fill="#c2b6a5" d="M425 356L511 472L460 430Z"/><path fill="#c9beae" d="M460 430L511 472L424 524Z"/><path fill="#c2b6a5" d="M511 472L544 525L424 524Z"/><path fill="#c6baa9" d="M424 524L544 525L511 628Z"/><path fill="#dcd4c8" d="M424 524L511 628L424 581Z"/><path fill="#d8cfc2" d="M424 581L511 628L466 667Z"/><path fill="#d3c9bb" d="M511 628L503 677L466 667Z"/><path fill="#dcd4c8" d="M544 -75L584 -51L511 28Z"/><path fill="#dcd4c8" d="M584 -51L585 -23L511 28Z"/><path fill="#dcd4c8" d="M511 28L585 -23L594 55Z"/><path fill="#d0c6b8" d="M511 28L594 55L503 77Z"/><path fill="#c9beae" d="M503 77L594 55L541 145Z"/><path fill="#d0c6b8" d="M594 55L575 144L541 145Z"/><path fill="#cdc3b4" d="M541 145L575 144L624 242Z"/><path fill="#cdc3b4" d="M541 145L624 242L553 224Z"/><path fill="#cdc3b4" d="M553 224L624 242L510 295Z"/><path fill="#cdc3b4" d="M624 242L615 284L510 295Z"/><path fill="#d3c9bb" d="M510 295L615 284L602 362Z"/><path fill="#d3c9bb" d="M510 295L602 362L499 371Z"/><path fill="#cdc3b4" d="M499 371L602 362L511 472Z"/><path fill="#d8cfc2" d="M602 362L581 428L511 472Z"/><path fill="#dcd4c8" d="M511 472L581 428L584 549Z"/><path fill="#c6baa9" d="M511 472L584 549L544 525Z"/><path fill="#dcd4c8" d="M544 525L584 549L511 628Z"/><path fill="#dcd4c8" d="M584 549L585 577L511 628Z"/><path fill="#dcd4c8" d="M511 628L585 577L594 655Z"/><path fill="#d0c6b8" d="M511 628L594 655L503 677Z"/><path fill="#d3c9bb" d="M584 -51L673 -98L694 17Z"/><path fill="#dcd4c8" d="M584 -51L694 17L585 -23Z"/><path fill="#dcd4c8" d="M585 -23L694 17L594 55Z"/><path fill="#c2b6a5" d="M694 17L692 58L594 55Z"/><path fill="#cdc3b4" d="M594 55L692 58L664 157Z"/><path fill="#d3c9bb" d="M594 55L664 157L575 144Z"/><path fill="#d8cfc2" d="M575 144L664 157L624 242Z"/><path fill="#d0c6b8" d="M664 157L688 245L624 242Z"/><path fill="#d8cfc2" d="M624 242L688 245L697 276Z"/><path fill="#d0c6b8" d="M624 242L697 276L615 284Z"/><path fill="#cdc3b4" d="M615 284L697 276L602 362Z"/><path fill="#d8cfc2" d="M697 276L681 385L602 362Z"/><path fill="#dcd4c8" d="M602 362L681 385L675 432Z"/><path fill="#d3c9bb" d="M602 362L675 432L581 428Z"/><path fill="#d8cfc2" d="M581 428L675 432L584 549Z"/><path fill="#c2b6a5" d="M675 432L673 502L584 549Z"/><path fill="#d3c9bb" d="M584 549L673 502L694 617Z"/><path fill="#dcd4c8" d="M584 549L694 617L585 577Z"/><path fill="#dcd4c8" d="M585 577L694 617L594 655Z"/><path fill="#c2b6a5" d="M694 617L692 658L594 655Z"/></g></pattern><path id="j0" d="M429 476Q411 475 411 455Q410 435 414 417Q420 391 427 351Q434 312 442 266Q449 220 455 175Q460 130 461 93Q461 85 458 82Q455 80 444 80Q380 81 324 84Q268 88 204 92Q178 93 147 97Q116 102 90 107Q71 111 64 109Q56 108 47 102Q35 93 19 77Q2 61 0 56Q-2 47 9 33Q19 19 33 20Q53 25 88 27Q122 30 156 30Q200 30 233 29Q266 28 300 25Q334 23 382 19Q447 13 473 4Q482 1 489 0Q495 0 503 4L573 30Q589 35 582 59Q578 74 571 105Q563 136 558 158Q553 182 546 217Q538 252 529 289Q520 327 512 359Q504 391 498 408Q475 476 429 476Z"/><path id="j1" d="M107 418Q84 417 66 393Q49 369 49 318V161Q49 117 44 95Q39 73 13 56Q-7 43 4 25Q23 -6 53 2Q70 5 91 15Q112 25 127 36Q138 43 146 51Q155 59 154 67Q150 84 148 110Q147 137 147 156V309Q147 337 155 346Q163 355 183 354Q208 353 232 353Q256 353 289 351Q322 350 372 347Q443 343 485 334Q527 325 542 320Q553 316 560 319Q567 322 571 328Q579 338 587 355Q595 373 595 378Q595 386 583 398Q572 410 565 410Q546 408 496 408Q446 408 390 410Q386 410 377 410Q369 411 358 411Q333 412 297 413Q262 415 224 416Q187 417 155 417Q124 418 107 418Z"/><path id="j2" d="M110 427Q87 427 69 403Q52 378 52 327V141Q52 109 45 96Q39 82 16 69Q-5 57 2 40Q10 20 23 16Q36 11 51 13Q68 15 93 22Q118 28 135 33Q179 34 239 32Q299 29 363 25Q434 20 472 14Q510 7 525 2Q536 -2 543 1Q550 4 554 10Q562 20 571 36Q580 52 580 57Q580 65 568 77Q557 89 550 89Q531 87 484 87Q437 86 381 87Q313 88 250 91Q188 93 149 95V318Q149 346 157 355Q165 364 185 363Q210 362 232 362Q255 362 286 361Q317 360 367 357Q438 353 480 346Q522 338 537 334Q548 330 555 333Q562 336 566 342Q574 352 582 369Q590 385 590 390Q590 398 578 410Q567 422 560 422Q541 420 491 420Q441 419 385 420Q376 420 350 421Q325 421 291 422Q257 423 222 425Q187 426 157 427Q127 427 110 427Z"/><path id="j3" d="M102 453Q79 452 62 428Q44 404 44 353V276Q43 269 32 261Q21 253 11 246Q1 240 0 235Q-1 225 9 211Q19 197 29 197Q51 201 76 201Q101 202 120 203Q141 204 176 203Q210 203 252 202Q294 201 337 198Q380 196 418 193Q421 171 423 139Q425 107 426 89Q426 80 423 77Q419 75 413 75Q402 75 371 76Q340 78 302 80Q263 82 227 84Q191 86 171 88Q156 89 140 91Q124 94 105 98Q85 102 76 101Q67 100 58 93Q48 85 32 70Q16 56 14 52Q11 45 20 31Q29 18 40 16Q79 23 130 24Q180 26 257 24Q281 23 315 20Q349 18 382 13Q414 9 432 3Q445 -2 459 2L533 19Q548 26 543 43L524 104L502 185Q513 192 523 202Q533 212 533 217Q533 229 523 242Q513 256 501 258Q447 257 381 258Q314 259 250 261Q186 264 140 267V344Q140 372 148 380Q156 389 176 389Q201 389 221 388Q241 388 270 386Q298 385 348 383Q419 378 460 372Q501 366 516 361Q527 357 534 360Q541 363 545 369Q553 379 561 395Q569 411 569 416Q569 424 558 436Q546 448 539 448Q524 446 489 446Q453 446 410 446Q399 446 388 446Q376 446 364 446Q355 446 333 446Q310 447 281 449Q250 450 215 451Q180 452 150 452Q119 453 102 453Z"/><path id="j4" d="M97 450Q84 450 78 438Q72 427 70 411L50 135Q48 105 42 89Q35 74 15 64Q-5 53 1 35Q6 20 18 12Q30 4 46 7Q63 10 82 15Q101 21 119 27Q148 27 188 26Q227 26 266 24Q304 23 333 21Q361 20 367 20Q396 18 423 14Q450 11 469 4Q469 4 470 4Q478 1 482 0Q485 0 494 2L573 21Q586 24 582 43L563 128Q558 151 552 190Q546 229 540 269Q534 310 530 340Q539 347 549 356Q559 366 561 371Q562 381 553 395Q544 409 532 411Q509 409 471 409Q433 409 388 409Q342 409 297 410Q251 411 212 412Q173 413 147 415Q139 429 126 439Q112 450 97 450ZM156 350Q194 350 246 349Q297 349 351 347Q404 345 447 343Q449 318 452 281Q454 244 457 205Q459 167 461 136Q462 105 462 93Q462 84 459 81Q455 79 449 79Q440 79 407 79Q373 80 327 81Q280 83 232 84Q184 86 147 88Z"/><path id="j6" d="M54 478Q31 485 17 477Q3 469 0 458Q-1 452 4 443Q9 434 16 430Q57 408 101 374Q144 339 184 299Q223 258 255 217Q286 175 303 139Q314 117 319 94Q323 71 304 55H303Q296 48 293 43Q289 37 293 28Q301 11 315 4Q329 -3 343 2Q363 8 390 25Q417 41 432 55Q440 62 447 72Q453 81 451 87Q445 94 432 116Q418 138 403 165Q397 175 391 185Q384 195 377 206Q441 246 490 274Q539 302 595 316Q612 324 627 344Q641 364 650 386Q659 407 659 423Q658 433 648 442Q638 450 626 455Q614 459 607 458Q571 427 525 391Q478 355 430 320Q381 284 338 256Q295 309 244 356Q192 402 143 435Q93 467 54 478Z"/><path id="j7" d="M251 446Q180 446 123 420Q66 395 33 346Q0 298 0 229Q0 165 34 114Q67 62 128 31Q188 0 267 0Q336 0 392 26Q449 51 482 98Q515 145 515 212Q515 283 481 336Q447 389 388 418Q328 446 251 446ZM251 380Q296 380 333 362Q370 343 392 306Q414 270 414 217Q414 150 372 108Q330 67 262 67Q209 67 172 90Q136 114 118 150Q100 187 100 227Q100 297 142 338Q183 380 251 380Z"/><path id="j9" d="M55 528Q43 532 23 532Q4 531 1 515Q-1 508 3 499Q7 490 16 486Q72 459 125 419Q178 379 217 334Q257 289 271 249Q274 241 271 227Q237 227 195 231Q154 235 115 243Q97 247 91 246Q85 244 73 237L72 236Q66 232 50 217Q35 202 30 193Q28 184 39 171Q50 158 59 158Q89 165 124 168Q159 171 211 170Q261 170 311 168Q361 166 413 163Q469 160 506 152Q544 145 556 142Q574 137 582 149Q589 162 594 180Q599 197 600 202Q600 210 589 220Q578 229 571 229Q554 227 509 225Q464 223 408 223Q395 223 383 223Q372 223 361 224Q379 240 379 254Q369 277 353 301Q392 324 421 338Q450 353 478 362Q506 372 540 382Q557 392 570 412Q584 432 592 453Q600 474 600 489Q600 499 591 506Q582 514 570 517Q559 520 552 517Q498 473 438 427Q378 381 321 345Q282 391 234 428Q186 466 139 492Q92 517 55 528ZM271 94Q252 91 226 84Q200 76 176 65Q153 54 140 43Q136 38 137 28Q139 18 145 9Q152 0 161 0Q186 5 218 8Q250 12 282 14Q314 16 338 16Q370 16 396 14Q422 13 441 11Q457 12 468 21Q479 30 478 38Q477 48 469 63Q461 78 449 85Q431 91 398 94Q366 97 331 97Q297 97 271 94Z"/><path id="j13" d="M327 581Q259 583 211 560Q162 536 137 497Q111 458 111 416Q111 377 135 341Q158 305 206 280Q254 256 326 254Q385 254 433 272Q481 289 510 323Q538 357 538 409Q538 450 515 488Q491 527 444 552Q397 578 327 581ZM85 235Q66 238 61 237Q55 236 42 228Q36 224 21 208Q5 193 0 184Q-2 175 12 162Q25 149 34 149Q67 154 89 156Q110 159 133 160Q156 160 191 161Q224 161 265 160Q306 160 348 158Q389 156 424 153Q480 148 526 142Q572 135 594 129Q612 124 620 136Q628 149 633 164Q638 180 639 190Q639 198 628 207Q617 216 610 216Q599 214 568 212Q536 211 496 210Q456 208 418 209Q385 209 348 210Q311 212 280 214Q248 215 229 217Q190 220 157 224Q124 228 85 235ZM325 517Q366 515 392 498Q417 482 429 457Q441 432 441 406Q441 383 430 361Q419 339 395 324Q370 309 328 309Q266 309 237 341Q207 373 207 414Q207 461 240 489Q273 517 325 517ZM279 94Q260 91 232 84Q203 76 177 65Q151 54 138 43Q134 38 136 28Q137 18 144 9Q150 0 159 0Q184 5 220 8Q256 12 292 14Q328 16 352 16Q420 16 463 11Q479 12 490 21Q501 30 500 38Q499 48 491 63Q483 78 471 85Q453 91 417 94Q381 97 343 97Q305 97 279 94Z"/><path id="j14" d="M87 890Q69 890 64 865Q59 842 58 807Q58 771 58 750Q58 744 58 742V144Q58 116 55 102Q53 88 44 79Q36 69 17 57Q7 51 2 43Q-2 35 3 25Q11 8 24 3Q37 -2 53 1Q76 5 101 17Q126 28 142 39Q160 51 160 63Q158 76 155 99Q152 122 152 145L151 404Q196 402 232 393Q268 383 282 379Q293 375 300 378Q307 380 311 386Q319 396 327 414Q335 432 335 439Q335 449 322 459Q310 468 303 468Q266 463 225 462Q185 460 151 460V737Q151 756 148 782Q145 807 138 832Q131 857 118 874Q106 890 87 890Z"/><path id="j18" d="M101 317Q79 322 70 320Q60 318 49 310Q43 305 32 295Q21 285 12 275Q2 264 0 259Q-2 251 9 236Q20 221 32 222Q64 229 108 233Q152 237 202 237Q244 237 289 237Q334 236 378 235L376 151Q375 107 372 88Q369 68 347 52Q339 46 336 39Q333 32 339 22Q347 6 359 2Q370 -2 383 1Q400 5 423 17Q446 28 457 37Q469 46 473 51Q476 56 476 61Q472 78 470 106Q468 134 467 153Q466 174 466 194Q465 213 464 233Q496 232 526 231Q555 229 580 228Q642 225 693 219Q743 212 774 204Q794 199 802 201Q809 202 816 213Q823 223 831 241Q839 259 839 266Q838 277 825 288Q811 298 805 298Q777 295 751 294Q724 292 689 291Q653 290 597 291Q511 292 422 295Q333 297 246 301Q203 302 168 307Q132 311 101 317Z"/></defs></svg>
+<div class="ja ja-head" aria-hidden="true"><svg viewBox="0 0 569 453" style="left:2%;top:62px;width:calc(5.0*var(--u));height:calc(4.0*var(--u));transform:rotate(10deg)"><use href="#j3"/></svg><svg viewBox="0 0 590 427" style="left:45%;top:8px;width:calc(7.5*var(--u));height:calc(5.4*var(--u));transform:rotate(-10deg)"><use href="#j2"/></svg><svg viewBox="0 0 335 890" style="left:30%;top:22px;width:calc(2.3*var(--u));height:calc(6.0*var(--u));transform:rotate(8deg)"><use href="#j14"/></svg><svg viewBox="0 0 584 476" style="left:90%;top:70px;width:calc(10.0*var(--u));height:calc(8.2*var(--u));transform:rotate(0deg)"><use href="#j0"/></svg></div>
+<!-- /자개 -->
+<div class="wrap"><header>
+ <a href="#home" aria-label="가:닿다 첫 화면"><b>가<span class="dot">:</span>닿다</b></a>
+ <nav><a href="#home" data-en="Home">첫 화면</a><a href="#guide" data-en="How we work">작업 안내</a><a href="#made" data-en="Our work">함께한 일</a><a href="#send" data-en="From Korea">한국에서 보내기</a></nav>
+ <button type="button" id="lang"></button>
+</header></div>
+
+<main id="home-view" class="wrap">
+ <div class="hero">
+<!-- 자개 -->
+<div class="ja" aria-hidden="true"><svg viewBox="0 0 584 476" style="left:78%;top:92px;width:calc(22.0*var(--u));height:calc(17.9*var(--u));transform:rotate(0deg)"><use href="#j0"/></svg><svg viewBox="0 0 335 890" style="left:68%;top:62%;width:calc(3.4*var(--u));height:calc(9.0*var(--u));transform:rotate(8deg)"><use href="#j14"/></svg><svg viewBox="0 0 639 581" style="left:89%;top:68%;width:calc(14.0*var(--u));height:calc(12.7*var(--u));transform:rotate(-8deg)"><use href="#j13"/></svg><svg viewBox="0 0 590 427" style="left:45%;top:14px;width:calc(8.0*var(--u));height:calc(5.8*var(--u));transform:rotate(-10deg)"><use href="#j2"/></svg><svg viewBox="0 0 600 532" style="left:56%;top:80%;width:calc(8.0*var(--u));height:calc(7.1*var(--u));transform:rotate(6deg)"><use href="#j9"/></svg><svg viewBox="0 0 839 321" style="left:28%;top:88%;width:calc(6.0*var(--u));height:calc(2.3*var(--u));transform:rotate(-8deg)"><use href="#j18"/></svg><svg viewBox="0 0 583 450" style="left:-3%;top:66%;width:calc(11.0*var(--u));height:calc(8.5*var(--u));transform:rotate(-10deg)"><use href="#j4"/></svg><svg viewBox="0 0 569 453" style="left:5%;top:11%;width:calc(5.0*var(--u));height:calc(4.0*var(--u));transform:rotate(10deg)"><use href="#j3"/></svg></div>
+<!-- /자개 -->
+  <h1 class="name" aria-label="가:닿다"><span>가</span><span class="dot">:</span><span class="to">닿다</span></h1>
+  <p class="tag" data-en="To reach someone, near or far">멀리 있는 마음까지 닿는 일</p>
+  <div class="row"><p class="label" data-en="Gadata comes from the Korean word 가닿다.&lt;br&gt;It means to reach someone.">우리말 "가닿다"에서 온 이름입니다.<br>Gadata. To reach someone, near or far</p><button class="btn" data-talk id="talk-top" data-en="Contact us">상담하기</button></div>
+ </div>
+ <section class="work" aria-labelledby="w">
+  <h2 class="label" id="w" data-en="What we do">하는 일</h2>
+  <div class="cols">
+   <div><h3 data-en="Websites">홈페이지</h3><p data-en="We build the pages you need, from introduction and news to contact. Registration with Naver and Google search is included.">소개와 소식, 문의까지 필요한 화면을 만듭니다. 네이버와 구글 검색 등록도 함께 해 드립니다.</p></div>
+   <div><h3 data-en="Videos">소개 영상</h3><p data-en="We show what you do in a short, simple way.">하시는 일을 짧고 쉽게 보여 줍니다.</p></div>
+   <div><h3 data-en="Writing">소개 글</h3><p data-en="We write so that anyone can understand.">처음 보는 사람도 이해할 수 있게 씁니다.</p></div>
+   <div><h3 data-en="Print design">인쇄물 디자인</h3><p data-en="We design posters, banners and booklets in one matching style.">포스터와 현수막, 자료집을 같은 분위기로 맞춥니다.</p></div>
+  </div>
+  <a class="more" href="#guide" data-en="See steps and payment">진행 순서와 결제 안내 보기</a>
+ </section>
+ <section class="show" aria-labelledby="wk">
+  <h2 class="label" id="wk" data-en="Our work">함께한 일</h2>
+  <div class="picks">
+   <a class="tile big" href="#websites"><img src="img/work-kbsca.jpg" width="1280" height="720" alt="불교영적돌봄협회 홈페이지 첫 화면"><h3 data-en="Websites">홈페이지</h3><p data-en="Korea Buddhist Spiritual Care Association&lt;br&gt;Hospital Ministry of the Propagation Department (Jogye Order of Korean Buddhism)">불교영적돌봄협회, 대한불교조계종 병원전법단</p></a>
+   <a class="tile" href="#content"><img src="img/work-youtube.jpg" width="1280" height="720" alt="불교영적돌봄협회 소개 영상 화면"><h3 data-en="Content">콘텐츠</h3><p data-en="YouTube planning, production and management">유튜브 기획, 제작, 운영</p></a>
+   <a class="tile" href="#print"><img src="img/work-print.jpg" width="1280" height="720" alt="세미나 포스터, 엑스배너, 현수막, 자료집 표지"><h3 data-en="Print design">인쇄물 디자인</h3><p data-en="Posters, banners and booklets">포스터, 배너, 현수막, 자료집</p></a>
+  </div>
+  <a class="more" href="#made" data-en="See all our work">함께한 일 모두 보기</a>
+ </section>
+ <section class="people" aria-labelledby="pp">
+  <h2 class="label" id="pp" data-en="Who we are">일하는 사람</h2>
+  <p class="vow" data-en="We reach you through&lt;br&gt;warm, sincere communication.">사람 냄새 나는<br>따뜻한 소통으로 닿겠습니다.</p>
+  <div class="duo">
+   <div><p class="who" data-en="Person 1">사람 1</p><h3 data-en="Plans content and designs it">콘텐츠를 기획하고 디자인합니다</h3><dl>
+    <div><dt data-en="Content marketing">콘텐츠 마케팅</dt><dd data-en="10+ years">10년 이상</dd></div>
+    <div><dt data-en="Print design (POP displays, brochures)">편집 디자인(POP, 브로셔 등 인쇄물)</dt><dd data-en="7 years">7년</dd></div>
+    <div><dt data-en="Naver Smart Store setup, Shopify setup and operation">네이버 스마트스토어 구축, 쇼피파이 구축과 운영</dt><dd data-en="5 years">5년</dd></div>
+    <div><dt data-en="Cosmetics B2B">화장품 B2B 실무</dt><dd data-en="5 years">5년</dd></div>
+   </dl></div>
+   <div><p class="who" data-en="Person 2">사람 2</p><h3 data-en="Builds websites and software">홈페이지와 프로그램을 만듭니다</h3><dl>
+    <div><dt data-en="Software planning and design">프로그램 기획과 설계</dt><dd data-en="25 years">25년</dd></div>
+    <div><dt data-en="Leading public-sector projects and reviewing designs (PM, PL)">공공 프로젝트 총괄과 설계 점검 (PM,&nbsp;PL)</dt><dd data-en="20 years">20년</dd></div>
+   </dl></div>
+  </div>
+ </section>
+ <section class="two">
+  <h2 class="label" data-en="From Korea">한국에서 보내기</h2>
+  <div><p class="big" data-en="We buy Korean products for you and send them abroad.">한국 제품을 대신 사서 해외로 보내 드립니다.</p><p class="note" data-en="Tell us what you want and which country to send it to.">해외 구매 대행입니다.</p><a class="more" href="#send" data-en="See steps and cost">맡기는 순서와 비용 보기</a></div>
+ </section>
+ <section class="ask">
+  <h2 class="label" data-en="Start a project">제작 의뢰</h2>
+  <button data-talk id="talk-main" data-en="Chat with us &lt;i&gt;→&lt;/i&gt;">채널톡으로 상담하기 <i>→</i></button>
+  <p data-en="Tell us what you want to make, when you need it and your budget.&lt;br&gt;You can send logos and photos by chat too.">만들고 싶은 것, 필요한 날짜, 생각하시는 예산을 알려 주세요.<br>로고나 사진 같은 자료도 채널톡으로 보내 주시면 됩니다.</p>
+ </section>
+</main>
+
+<main id="made" class="wrap" hidden>
+ <h1 class="lead" data-en="Our &lt;span class='reach'&gt;work&lt;/span&gt;">함께한 <span class="reach">일</span></h1>
+ <nav class="tabs"><a href="#websites" data-en="Websites">홈페이지</a><a href="#content" data-en="Content">콘텐츠</a><a href="#print" data-en="Print design">인쇄물 디자인</a></nav>
+ <!-- 작업을 더할 때는 해당 탭의 tiles 안에 <a class="tile"> 한 줄을 추가합니다. -->
+ <div class="tiles" data-tab="#websites">
+   <a class="tile" href="https://kbsca.org/" target="_blank" rel="noopener"><img src="img/work-kbsca.jpg" width="1280" height="720" loading="lazy" alt="불교영적돌봄협회 홈페이지 첫 화면"><h3 data-en="Korea Buddhist Spiritual Care Association">불교영적돌봄협회</h3><p data-en="Opened November 2026">2026년 11월 오픈</p></a>
+   <a class="tile" href="https://hospitaljbd.or.kr/" target="_blank" rel="noopener"><img src="img/work-hospital.jpg" width="960" height="540" loading="lazy" alt="병원전법단 홈페이지 첫 화면"><h3 data-en="Hospital Ministry of the Propagation Department&lt;br&gt;(Jogye Order of Korean Buddhism)">대한불교조계종 병원전법단</h3><p data-en="Opened July 2026">2026년 7월 오픈</p></a>
+ </div>
+ <div class="tiles" data-tab="#content" hidden>
+   <a class="tile" href="https://www.youtube.com/@kbsca.official" target="_blank" rel="noopener"><img src="img/work-youtube.jpg" width="1280" height="720" loading="lazy" alt="불교영적돌봄협회 소개 영상 화면"><h3 data-en="Korea Buddhist Spiritual Care Association YouTube">불교영적돌봄협회 유튜브</h3><p data-en="Planning, production and channel management">콘텐츠 기획, 제작, 운영</p></a>
+ </div>
+ <div class="tiles" data-tab="#print" hidden>
+   <a class="tile" href="#seminar"><img src="img/work-print.jpg" width="1280" height="720" loading="lazy" alt="세미나 포스터, 엑스배너, 현수막, 자료집 표지"><h3 data-en="Seminar on spiritual care in Korean Buddhism">한국불교 영적돌봄 세미나</h3><p data-en="Poster, banners, booklet cover and layout. December 2026">포스터, 엑스배너, 현수막, 자료집 표지와 편집. 2026년 12월</p></a>
+ </div>
+ <section><button class="btn" data-talk id="talk-made" data-en="Chat with us">채널톡으로 상담하기</button></section>
+</main>
+
+<main id="seminar-view" class="wrap" hidden>
+ <h1 class="lead" data-en="Seminar on spiritual care&lt;br&gt;in Korean Buddhism">한국불교 영적돌봄 세미나</h1>
+ <p class="note" data-en="A Historical Study of Spiritual Care for Patients in Korean Buddhism&lt;br&gt;December 5, 2026">한국불교 환자 영적돌봄에 대한 역사적 고찰<br>2026년 12월 5일</p>
+ <div class="works">
+  <section class="poster"><h3 data-en="Poster">포스터</h3><img src="img/seminar-poster.jpg" width="900" height="1268" loading="lazy" alt="검은 바탕에 석불 옆얼굴과 흰 제목을 넣은 세미나 포스터"></section>
+  <section class="xbanner"><h3 data-en="X-banner">엑스배너</h3><img src="img/seminar-xbanner.jpg" width="700" height="2100" loading="lazy" alt="남색 바탕에 석불 사진과 제목을 넣은 세로 배너"></section>
+  <section class="banner-out"><h3 data-en="Outdoor banner">외부 현수막</h3><img src="img/seminar-banner-out.jpg" width="1800" height="231" loading="lazy" alt="밝은 바탕에 연꽃과 초록 곡선을 넣은 가로 현수막"></section>
+  <section class="banner-in"><h3 data-en="Indoor banner">내부 현수막</h3><img src="img/seminar-banner-in.jpg" width="2000" height="100" loading="lazy" alt="한 줄 제목을 넣은 길고 얇은 가로 현수막"></section>
+  <section class="booklet"><h3 data-en="Booklet front and back cover">자료집 표지와 뒤표지</h3><img src="img/seminar-booklet.jpg" width="794" height="2246" loading="lazy" alt="석불 사진과 초록 띠를 넣은 자료집 앞뒤 표지"></section>
+ </div>
+ <section><a class="more" href="#print" data-en="Back to print design">인쇄물 디자인으로 돌아가기</a></section>
+</main>
+
+<main id="guide" class="wrap" hidden>
+ <h1 class="lead" data-en="We turn your story into&lt;br&gt;websites, videos, words and print.">여러분의 이야기를<br>홈페이지와 영상,<br>글과 인쇄물로 만듭니다.</h1>
+ <div class="grid">
+  <div><span>1</span><h3 data-en="Websites">홈페이지</h3><p data-en="We build the pages you need, from introduction and news to contact.">소개와 소식, 문의까지 필요한 화면을 만듭니다.</p></div>
+  <div><span>2</span><h3 data-en="Videos">소개 영상</h3><p data-en="We show what you do in a short, simple way.">하시는 일을 짧고 쉽게 보여 줍니다.</p></div>
+  <div><span>3</span><h3 data-en="Writing">소개 글</h3><p data-en="We write so that anyone can understand.">처음 보는 사람도 이해할 수 있게 씁니다.</p></div>
+  <div><span>4</span><h3 data-en="Print design">인쇄물 디자인</h3><p data-en="We design posters, banners and booklets in one matching style.">포스터와 현수막, 자료집을 같은 분위기로 맞춥니다.</p></div>
+ </div>
+ <section><h2 class="t" data-en="Included with every website">홈페이지 제작 시 함께 해 드립니다</h2>
+ <p class="note intro" data-en="A website only helps when people can find it. So we register it with search engines too.">만들어도 검색에 나오지 않으면 찾아오기 어렵습니다. 그래서 검색 등록까지 마치고 드립니다.</p><dl class="rows">
+  <div><dt data-en="Search registration">검색 등록</dt><dd data-en="We register your site with Naver and Google.">네이버와 구글에 사이트를 등록합니다.</dd></div>
+  <div><dt data-en="Search setup (SEO)">검색 설정(SEO)</dt><dd data-en="We write a title and description for each page and submit a site map.">페이지마다 제목과 설명을 넣고, 사이트&nbsp;지도를 제출합니다.</dd></div>
+  <div><dt data-en="AI search setup (GEO)">AI 검색 설정(GEO)</dt><dd data-en="We organize your information so AI can read it well.">AI가 내용을 잘 읽도록 정보를 정리합니다.</dd></div>
+  <div><dt data-en="Website maintenance">홈페이지 유지보수</dt><dd data-en="Free for 30 days after delivery. After that, we agree on it separately.">납품 뒤 30일은 무료입니다. 그&nbsp;뒤의 유지보수는 따로 협의합니다.</dd></div>
+  <div><dt data-en="Already have a website?">홈페이지가 이미 있다면</dt><dd data-en="You can order just the search work. Send us your website address and we will check it and give you a price.">검색 등록과 설정만 따로 맡기실 수 있습니다. 홈페이지 주소를 알려 주시면 살펴보고 견적을 드립니다.</dd></div>
+  <div><dt data-en="Please note">알아 두실 점</dt><dd data-en="Naver and Google decide the ranking, so we do not promise a position. Keyword research and monthly search care are quoted separately.">검색 순위는 네이버와 구글이 정하므로 약속드리지 않습니다. 검색어&nbsp;조사와 매달 하는 검색 관리는 따로 견적을 드립니다.</dd></div></dl></section>
+ <section><h2 class="t" data-en="Steps">진행 순서</h2><dl class="rows">
+  <div><dt data-en="Talk">상담</dt><dd data-en="Tell us by chat what you want to do. The more detail you give, the sooner we can start.">채널톡으로 하고 싶은 일을 알려 주세요. 자세히 작성할수록 시작이 빠릅니다.</dd></div>
+  <div><dt data-en="Scope">범위 확인</dt><dd data-en="We put the work, dates and price on one page.">만들 것과 기간, 금액을 한 장으로 정리해 드립니다.</dd></div>
+  <div><dt data-en="Draft">시안</dt><dd data-en="You get one draft and up to two rounds of changes.">시안 1개를 드리고 2번까지 고칩니다.</dd></div>
+  <div><dt data-en="Make">제작</dt><dd data-en="We build the approved draft, then make one round of changes.">확정된 시안으로 만들고, 제작 뒤 1번 고칩니다.</dd></div>
+  <div><dt data-en="Deliver">납품</dt><dd data-en="We check it with you on computer and phone, then hand it over.">PC와 모바일에서 함께 확인한 뒤 드립니다.</dd></div></dl></section>
+ <section><h2 class="t" data-en="Before we start">시작하기 전에 알아 두실 점</h2><dl class="rows">
+  <div><dt data-en="Time">기간</dt><dd data-en="Counted from the day we receive all your materials.">자료를 모두 받은 날부터 셉니다.</dd></div>
+  <div><dt data-en="Payment">결제</dt><dd data-en="50% at the start, 30% when the draft is approved, 20% on delivery. VAT is extra.">시작할 때 50%, 시안 확정 때 30%, 납품 때 20%입니다. 부가세는 따로 붙습니다.</dd></div>
+  <div><dt data-en="Care">관리</dt><dd data-en="Free care for 30 days after delivery.">납품 뒤 30일은 무료로 관리해 드립니다.</dd></div>
+  <div><dt data-en="Not included">하지 않는 일</dt><dd data-en="Photo shoots and running ads.">사진 촬영과 광고 집행은 포함되지 않습니다.</dd></div></dl></section>
+ <section><button class="btn" data-talk id="talk-guide" data-en="Chat with us">채널톡으로 상담하기</button></section>
+</main>
+
+<main id="send" class="wrap" hidden>
+ <h1 class="lead" data-en="We buy Korean products&lt;br&gt;and send them abroad.">한국 제품을 대신 사서<br>해외로 보내 드립니다.</h1>
+ <div class="grid">
+  <div><span>1</span><h3 data-en="Buying">대신 사기</h3><p data-en="Send us a link or a photo. We buy it for you.">원하는 제품의 주소나 사진을 보내 주시면 대신 삽니다.</p></div>
+  <div><span>2</span><h3 data-en="Shipping">해외로 보내기</h3><p data-en="We ship it to your address.">받으실 나라의 주소로 보내 드립니다.</p></div>
+  <div><span>3</span><h3 data-en="Business orders">사업용 주문</h3><p data-en="For bulk or B2B orders, we send you a separate quote.&lt;br&gt;Terms are T/T and FCA.">다량 주문이나 B2B를 희망하시면 견적서로 따로 진행합니다.<br>거래&nbsp;조건은 T/T,&nbsp;FCA입니다.</p></div>
+ </div>
+ <section><h2 class="t" data-en="Korean products we mainly buy">주로 사 드리는 것</h2>
+  <div class="goods">
+   <div><h3 data-en="Cosmetics">화장품</h3><ul><li data-en="Skincare">기초 화장품</li><li data-en="Sunscreen">선크림</li><li data-en="Sheet masks and more">마스크팩 등</li></ul></div>
+   <div><h3 data-en="Stationery">문구</h3><ul><li data-en="Stickers">스티커</li><li data-en="Pens">펜</li><li data-en="Diaries and more">다이어리 등</li></ul></div>
+  </div>
+  <p class="goods-note" data-en="* Looking for something else? Please ask us.">* 기타 품목도 문의 주세요.</p>
+ </section>
+ <section><h2 class="t" data-en="Steps">맡기는 순서</h2><dl class="rows">
+  <div><dt data-en="Tell us">제품 알려 주기</dt><dd data-en="Send the product, quantity and country by chat.">채널톡으로 제품 주소나 사진, 수량, 받을 나라를 알려 주세요.</dd></div>
+  <div><dt data-en="Quote">금액 확인</dt><dd data-en="We check if it can be sent and tell you the total.">보낼 수 있는지 확인하고 전체 금액을 알려 드립니다.</dd></div>
+  <div><dt data-en="Buy">구매</dt><dd data-en="We buy it after you agree and pay.">금액을 확인하고 결제하시면 제품을 삽니다.</dd></div>
+  <div><dt data-en="Send">발송</dt><dd data-en="We pack it, ship it by EMS, and send you the tracking number.">포장해서 EMS로 보내고, 배송 조회 번호를 드립니다.</dd></div>
+</dl></section>
+ <section><h2 class="t" data-en="Before we send">보내기 전에 알아 두실 점</h2><dl class="rows">
+  <div><dt data-en="Cost">비용</dt><dd data-en="Product price, service fee and shipping.">제품값, 대행 수수료, 해외 배송비를 더한 금액입니다.</dd></div>
+  <div><dt data-en="Customs">관세와 세금</dt><dd data-en="Import duty and tax are paid by the receiver.">받는 나라에서 붙는 관세와 세금은 받는&nbsp;분이 내십니다.</dd></div>
+  <div><dt data-en="Limits">보내기 어려운&nbsp;것</dt><dd data-en="Flammable items, such as perfume or spray, and items your country does not allow.">향수나 스프레이처럼 불이 붙기 쉬운 것, 받는 나라에서 막는 것은 보내기 어렵습니다.</dd></div>
+   <div><dt data-en="B2B terms">B2B 거래 조건</dt><dd data-en="Payment is by T/T (bank transfer) and delivery is FCA.&lt;br&gt;We file the export declaration and hand the goods to the carrier in Korea. The buyer arranges and pays for international shipping and import clearance.&lt;br&gt;EXW is also available on request.">결제는 T/T(은행 송금), 인도 조건은 FCA입니다.<br>수출 신고를 마친 뒤 한국에서 운송사에 물건을 인도합니다. 국제 운송과 수입 통관은 사는&nbsp;분이 맡습니다.<br>원하시면 EXW도 가능합니다.</dd></div>
+</dl></section>
+ <section><button class="btn" data-talk id="talk-send" data-en="Chat with us">채널톡으로 상담하기</button></section>
+</main>
+
+<footer><!-- 자개 -->
+<div class="ja" aria-hidden="true"><svg viewBox="0 0 583 450" style="left:-2%;top:30%;width:calc(9.0*var(--u));height:calc(6.9*var(--u));transform:rotate(-10deg)"><use href="#j4"/></svg><svg viewBox="0 0 659 481" style="left:19%;top:-14%;width:calc(7.0*var(--u));height:calc(5.1*var(--u));transform:rotate(8deg)"><use href="#j6"/></svg><svg viewBox="0 0 839 321" style="left:36%;top:58%;width:calc(6.0*var(--u));height:calc(2.3*var(--u));transform:rotate(-8deg)"><use href="#j18"/></svg><svg viewBox="0 0 639 581" style="left:50%;top:-10%;width:calc(8.0*var(--u));height:calc(7.3*var(--u));transform:rotate(-8deg)"><use href="#j13"/></svg><svg viewBox="0 0 595 418" style="left:68%;top:48%;width:calc(7.0*var(--u));height:calc(4.9*var(--u));transform:rotate(8deg)"><use href="#j1"/></svg><svg viewBox="0 0 515 446" style="left:86%;top:-22%;width:calc(13.0*var(--u));height:calc(11.3*var(--u));transform:rotate(0deg)"><use href="#j7"/></svg></div>
+<!-- /자개 -->
+<div class="wrap"><p data-en="GADATA (가닿다)">가닿다 (GADATA)</p>
+<!-- 정해지면 "준비 중"과 바로 앞 data-en을 실제 내용으로 바꿉니다. -->
+<dl>
+ <div><dt data-en="Business No.">사업자등록번호</dt><dd>183-74-00422</dd></div>
+ <div><dt data-en="Representative">대표자</dt><dd data-en="Coming soon">준비 중</dd></div>
+ <div><dt data-en="Address">주소</dt><dd data-en="Coming soon">준비 중</dd></div>
+ <div><dt data-en="Email">이메일</dt><dd data-en="Coming soon">준비 중</dd></div>
+ <div><dt data-en="Online sales No.">통신판매업 신고번호</dt><dd data-en="Coming soon">준비 중</dd></div>
+ <div><dt data-en="Terms of use">이용약관</dt><dd data-en="Coming soon">준비 중</dd></div>
+</dl></div></footer>
+<button id="to-top" aria-label="맨 위로" title="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<button class="float" data-talk id="talk-float" aria-label="채널톡으로 상담하기" title="채널톡으로 상담하기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c-5 0-9 3.4-9 7.6 0 2.4 1.3 4.5 3.3 5.9L5.600 20.500l4-1.900c.8.1 1.600.2 2.400.2 5 0 9-3.400 9-7.700s-4-7.600-9-7.600Z"/><path stroke-width="2.200" d="M8 11.200h.01M12 11.200h.01M16 11.200h.01"/></svg></button>
+<div id="say" role="status" hidden></div>
+<script>
+{
+ // 채널톡의 "내 채널톡 주소"를 아래 따옴표 안에 넣으면 상담 버튼이 모두 연결됩니다.
+ const CHANNEL_TALK_URL = "";
+ const $ = s => document.querySelector(s), say = $('#say');
+ let timer;
+ document.querySelectorAll('[data-talk]').forEach(b => {
+  if (CHANNEL_TALK_URL) { b.addEventListener('click', () => { const a = document.createElement('a'); a.href = CHANNEL_TALK_URL; a.target = '_blank'; a.rel = 'noopener'; a.click(); }); return; }
+  b.addEventListener('click', () => { say.textContent = document.documentElement.lang === 'en' ? 'This is a draft. Chat is not open yet.' : '초안이라 아직 열리지 않습니다. 채널톡 주소를 연결하면 상담 창이 열립니다.'; say.hidden = false; clearTimeout(timer); timer = setTimeout(() => say.hidden = true, 3500); });
+ });
+ // 하위 화면의 큰 제목(.lead)을 한 줄씩 차례로 보여 줍니다.
+ const revealTitle = title => { const lines = [...title.querySelectorAll('.line')].map(l => l.innerHTML); title.innerHTML = (lines.length ? lines : title.innerHTML.split('<br>')).map((line, i) => `<span class="line" style="--i:${i}">${line}</span>`).join(' '); };
+ let opened = false;
+ const show = () => {
+  const hash = location.hash, tabs = ['#websites', '#content', '#print'];
+  const tab = tabs.includes(hash) ? hash : hash === '#seminar' ? '#print' : '#websites';
+  const page = hash === '#seminar' ? '#seminar' : tabs.includes(hash) ? '#made' : ['#made', '#guide', '#send'].includes(hash) ? hash : '#home';
+  const views = { '#home': '#home-view', '#guide': '#guide', '#made': '#made', '#seminar': '#seminar-view', '#send': '#send' };
+  const wasMade = !$('#made').hidden;
+  Object.entries(views).forEach(([key, view]) => { $(view).hidden = key !== page; });
+  document.querySelectorAll('[data-tab]').forEach(el => { el.hidden = el.dataset.tab !== tab; });
+  const menu = page === '#seminar' ? '#made' : page;
+  document.querySelectorAll('header nav a, .tabs a').forEach(a => a.hash === menu || (a.closest('.tabs') && a.hash === tab) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  if (!(wasMade && tabs.includes(hash))) scrollTo({ top: 0, behavior: 'instant' });
+  // 화면이 바뀌면 화면 낭독기가 알 수 있게 새 화면의 제목으로 초점을 옮깁니다.
+  if (opened && !(wasMade && page === '#made')) { const title = $(views[page] + ' h1'); title.tabIndex = -1; title.focus({ preventScroll: true }); }
+  const lead = $(views[page] + ' .lead');
+  if (lead && !(wasMade && page === '#made')) queueMicrotask(() => revealTitle(lead));
+  opened = true;
+ };
+ addEventListener('hashchange', show); show();
+ // 맨 아래에 가까워지면 위로 가는 화살표를 보여 줍니다. 짧은 화면에서는 나오지 않습니다.
+ const toTop = $('#to-top');
+ const checkEnd = () => toTop.classList.toggle('on', scrollY > 200 && innerHeight + scrollY > document.documentElement.scrollHeight - 240);
+ ['scroll', 'resize'].forEach(type => addEventListener(type, checkEnd, { passive: true }));
+ toTop.addEventListener('click', () => { scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); $('header a').focus({ preventScroll: true }); });
+ // 언어: 고른 적이 있으면 그 언어, 없으면 브라우저 언어로 엽니다. 영어 문장은 각 태그의 data-en에 있습니다.
+ const texts = [...document.querySelectorAll('[data-en]')].map(el => ({ el, ko: el.innerHTML, en: el.dataset.en }));
+ const setLang = lang => {
+  texts.forEach(t => { t.el.innerHTML = t[lang]; });
+  document.documentElement.lang = lang;
+  document.title = lang === 'en' ? 'Gadata' : '가:닿다';
+  $('#lang').textContent = lang === 'en' ? '한국어' : 'English';
+  $('#lang').lang = lang === 'en' ? 'ko' : 'en';
+  $('#talk-float').title = lang === 'en' ? 'Chat with us' : '채널톡으로 상담하기';
+  $('#talk-float').setAttribute('aria-label', $('#talk-float').title);
+  toTop.title = lang === 'en' ? 'Back to top' : '맨 위로';
+  toTop.setAttribute('aria-label', toTop.title);
+ };
+ let saved = null;
+ try { saved = localStorage.getItem('lang'); } catch {}
+ setLang(saved === 'ko' || saved === 'en' ? saved : navigator.language.toLowerCase().startsWith('ko') ? 'ko' : 'en');
+ $('#lang').addEventListener('click', () => {
+  const next = document.documentElement.lang === 'en' ? 'ko' : 'en';
+  setLang(next);
+  try { localStorage.setItem('lang', next); } catch {}
+ });
+}
+</script></body></html>
